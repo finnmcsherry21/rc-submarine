@@ -80,10 +80,22 @@ The camera flat cable and the RJ45 plug are modelled in the harness file as well
 
 ## Interference
 
-The full SolidCraft interference check of the final assembly, including the harness (`cad/check.py` writing `_work/intf_full.json`), was still running when this was written, so its final numbers are not included here.
+Full report: [analysis/interference_report.txt](../analysis/interference_report.txt).
 
-An earlier check, of the assembly before the harness was added (`_work/intf.json`, 00:23), checked 1192 body pairs and found 58 overlaps. The classifier in `analysis/interference.py` matched 56 of them as intended: O-ring and locking-cord squeezes (the rings are drawn unsqueezed), gland nuts on gland threads, screw threads in the tapped flanges and thruster bosses, thread-forming screws in the Ethernet bridge, and face contacts.
+**The full SolidCraft check of the final assembly, including the harness, is not conclusive.** It ran out of its 2400 s time budget (finished 01:42). Of 4686 candidate pairs, 3138 were cleared, 1196 were intersected and 1546 were not checked because time ran out. SolidCraft listed no overlaps, but that cannot be read as "no interference".
 
-It flagged **2 unintended overlaps**: each of the two M2x6 screws that hold the GY-521 IMU overlaps the sled deck by 1.39 mm³, at (-18, -31, -0.2) and (-34.4, -31, -0.2). This looks like the screw thread engaging the printed post, but it was not matched by a rule, and the CAD was not changed.
+`analysis/interference.py` then tried a mesh check on the 1548 pairs SolidCraft did not decide:
 
-Of the three pairs SolidCraft could not decide, a mesh check found the camera module 13.8 mm from the forward flange and 18.3 mm from the dome ring, so both are clear. The payload blank and its nut touch with 68.4 mm³ of overlap, which is the nut thread on the blank thread.
+| Mesh check result | Pairs |
+|---|---|
+| Not resolved (mesh lookup failed, mostly pairs with the harness) | 1370 |
+| Touching, overlap about 0 | 95 |
+| Overlap above 0.05 mm³ | 40 |
+| Apart, no overlap | 31 |
+| Bounding boxes do not touch, clear | 12 |
+
+The 40 overlaps above 0.05 mm³ are the tube and flange seals, the dome and end cap face seals, the penetrator gland seals and nuts, the EPDM pads against the tube and clamp rings, and the two ballast weights in the keel tray. The ballast overlaps are about 1135 mm³ each, which is the weights sitting in their pockets. None of these 40 is a harness clash, but 1370 pairs, mostly harness pairs, were not resolved, so harness clearance against the parts rests on the router result above (0 wire-to-wire clashes), not on this check.
+
+**Earlier check, before the harness was added** (`_work/intf.json`, 00:23): 1192 body pairs checked, 58 overlaps. The classifier matched 56 as intended: O-ring and locking-cord squeezes (rings drawn unsqueezed), gland nuts on gland threads, screw threads in the tapped flanges and thruster bosses, thread-forming screws in the Ethernet bridge, and face contacts.
+
+It flagged **2 unintended overlaps**: each of the two M2x6 screws that hold the GY-521 IMU overlaps the sled deck by 1.39 mm³, at (-18, -31, -0.2) and (-34.4, -31, -0.2). This looks like the screw thread engaging the printed post, but no rule matched it, and the CAD was not changed.

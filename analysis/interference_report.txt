@@ -1,0 +1,1577 @@
+INTERFERENCE REPORT, cad/rc_submarine_assembly.sc
+Generated 2026-12-27 01:51 NZDT with SolidCraft inspect.interference
+
+Pairs of bodies checked: 1363   overlaps found: 0   timed out: True
+Unintended overlaps: 0
+
+INTENDED OVERLAPS (each one matched by part pair and location)
+
+UNINTENDED OVERLAPS
+  none
+
+PAIRS SOLIDCRAFT COULD NOT DECIDE
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Dome ring / Camera Module 3 Wide: mesh check: surfaces 18.24 mm apart
+  Tube 3in 240 / Flange fwd: mesh check: surfaces 0.03 mm apart, overlap 446.20 mm3
+  Tube 3in 240 / Flange fwd: mesh check: surfaces 0.01 mm apart, overlap 446.20 mm3
+  Tube 3in 240 / Flange fwd: mesh check: surfaces 0.01 mm apart, overlap 446.20 mm3
+  Tube 3in 240 / Flange fwd: mesh check: surfaces 0.02 mm apart, overlap 446.20 mm3
+  Tube 3in 240 / Flange fwd: mesh check: surfaces 0.02 mm apart, overlap 446.20 mm3
+  Tube 3in 240 / Flange aft: mesh check: surfaces 0.01 mm apart, overlap 446.32 mm3
+  Tube 3in 240 / Flange aft: mesh check: surfaces 0.02 mm apart, overlap 446.32 mm3
+  Tube 3in 240 / Flange aft: mesh check: surfaces 0.03 mm apart, overlap 446.32 mm3
+  Tube 3in 240 / Flange aft: mesh check: surfaces 0.02 mm apart, overlap 446.32 mm3
+  Tube 3in 240 / Flange aft: mesh check: surfaces 0.02 mm apart, overlap 446.32 mm3
+  Tube 3in 240 / Foam saddle: mesh check: surfaces 0.78 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Sled deck: mesh check: surfaces 0.83 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Sled bulkhead: mesh check: surfaces 0.76 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Battery cradle: mesh check: surfaces 0.76 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Ethernet bridge: mesh check: surfaces 0.84 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / ESP32 DevKit V1: mesh check: surfaces 2.74 mm apart
+  Tube 3in 240 / Camera Module 3 Wide: mesh check: surfaces 22.58 mm apart
+  Tube 3in 240 / Clamp ring upper fwd: mesh check: surfaces 0.98 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Clamp ring lower fwd: mesh check: surfaces 0.98 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Epdm pad upper fwd: mesh check: surfaces 0.00 mm apart, overlap 1.67 mm3
+  Tube 3in 240 / Epdm pad lower fwd: mesh check: surfaces 0.01 mm apart, overlap 2.83 mm3
+  Tube 3in 240 / Clamp ring upper aft: mesh check: surfaces 0.98 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Clamp ring lower aft: mesh check: surfaces 0.98 mm apart, overlap 0.00 mm3
+  Tube 3in 240 / Epdm pad upper aft: mesh check: surfaces 0.01 mm apart, overlap 1.65 mm3
+  Tube 3in 240 / Epdm pad lower aft: mesh check: surfaces 0.00 mm apart, overlap 2.81 mm3
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Tube 3in 240 / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange fwd / Dome: mesh check: surfaces 0.00 mm apart, overlap 184.56 mm3
+  Flange fwd / Dome ring: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.79 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.76 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.78 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.79 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.77 mm apart
+  Flange fwd / Camera Module 3 Wide: mesh check: surfaces 13.76 mm apart
+  Flange fwd / Clamp ring upper fwd: mesh check: surfaces 4.79 mm apart, overlap 0.00 mm3
+  Flange fwd / Clamp ring lower fwd: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad upper fwd: mesh check: surfaces 3.79 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad lower fwd: mesh check: surfaces 1.79 mm apart, overlap 0.00 mm3
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / M3x12 A2 screw: not resolved: list index out of range
+  Flange fwd / Clamp ring upper fwd: mesh check: surfaces 4.79 mm apart, overlap 0.00 mm3
+  Flange fwd / Clamp ring lower fwd: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad upper fwd: mesh check: surfaces 3.79 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad lower fwd: mesh check: surfaces 1.86 mm apart, overlap 0.00 mm3
+  Flange fwd / Dome: mesh check: surfaces 0.00 mm apart, overlap 184.56 mm3
+  Flange fwd / Dome ring: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Flange fwd / Clamp ring upper fwd: mesh check: surfaces 4.80 mm apart, overlap 0.00 mm3
+  Flange fwd / Clamp ring lower fwd: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad upper fwd: mesh check: surfaces 3.80 mm apart, overlap 0.00 mm3
+  Flange fwd / Epdm pad lower fwd: mesh check: surfaces 1.89 mm apart, overlap 0.00 mm3
+  Flange aft / End cap 7xM10: mesh check: surfaces 0.00 mm apart, overlap 184.56 mm3
+  Flange aft / Tether penetrator: mesh check: surfaces 5.85 mm apart, overlap 0.00 mm3
+  Flange aft / Tether penetrator nut: mesh check: surfaces 1.80 mm apart, overlap 0.00 mm3
+  Flange aft / Vent plug: mesh check: surfaces 2.65 mm apart, overlap 0.00 mm3
+  Flange aft / Payload port blank: mesh check: surfaces 23.65 mm apart, overlap 0.00 mm3
+  Flange aft / Payload port nut: mesh check: surfaces 22.79 mm apart, overlap 0.00 mm3
+  Flange aft / Sled bulkhead: boxes do not touch, clear
+  Flange aft / Clamp ring upper aft: mesh check: surfaces 4.79 mm apart, overlap 0.00 mm3
+  Flange aft / Clamp ring lower aft: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad upper aft: mesh check: surfaces 3.79 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad lower aft: mesh check: surfaces 1.87 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator port_h: mesh check: surfaces 5.84 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator nut port_h: mesh check: surfaces 1.79 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator port_v: mesh check: surfaces 5.84 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator nut port_v: mesh check: surfaces 1.78 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator stbd_h: mesh check: surfaces 5.84 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator nut stbd_h: mesh check: surfaces 1.78 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator stbd_v: mesh check: surfaces 5.83 mm apart, overlap 0.00 mm3
+  Flange aft / Penetrator nut stbd_v: mesh check: surfaces 1.78 mm apart, overlap 0.00 mm3
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x12 A2 screw: not resolved: list index out of range
+  Flange aft / M3x8 steel screw: not resolved: list index out of range
+  Flange aft / M3x8 steel screw: not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Flange aft / Clamp ring upper aft: mesh check: surfaces 4.79 mm apart, overlap 0.00 mm3
+  Flange aft / Clamp ring lower aft: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad upper aft: mesh check: surfaces 3.79 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad lower aft: mesh check: surfaces 1.78 mm apart, overlap 0.00 mm3
+  Flange aft / End cap 7xM10: mesh check: surfaces 0.00 mm apart, overlap 184.56 mm3
+  Flange aft / Clamp ring upper aft: mesh check: surfaces 4.79 mm apart, overlap 0.00 mm3
+  Flange aft / Clamp ring lower aft: mesh check: surfaces 1.60 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad upper aft: mesh check: surfaces 3.79 mm apart, overlap 0.00 mm3
+  Flange aft / Epdm pad lower aft: mesh check: surfaces 1.82 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Tether penetrator: mesh check: surfaces 0.00 mm apart, overlap 24.36 mm3
+  End cap 7xM10 / Tether penetrator: mesh check: surfaces 0.00 mm apart, overlap 24.36 mm3
+  End cap 7xM10 / Tether penetrator nut: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Vent plug: mesh check: surfaces 0.20 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Payload port blank: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Payload port nut: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Penetrator port_h: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator port_h: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator nut port_h: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Penetrator port_v: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator port_v: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator nut port_v: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Penetrator stbd_h: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator stbd_h: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator nut stbd_h: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / Penetrator stbd_v: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator stbd_v: mesh check: surfaces 0.00 mm apart, overlap 23.08 mm3
+  End cap 7xM10 / Penetrator nut stbd_v: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / M3x12 A2 screw: not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  End cap 7xM10 / Wire harness (CableCauldron): not resolved: list index out of range
+  Dome / Dome ring: mesh check: surfaces 0.19 mm apart, overlap 0.00 mm3
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / Camera Module 3 Wide: mesh check: surfaces 18.24 mm apart
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Dome ring / M3x12 A2 screw: not resolved: list index out of range
+  Tether penetrator / Tether penetrator nut: mesh check: surfaces 0.00 mm apart, overlap 30.91 mm3
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether penetrator nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Vent plug / Wire harness (CableCauldron): not resolved: list index out of range
+  Vent plug / Wire harness (CableCauldron): not resolved: list index out of range
+  Vent plug / Wire harness (CableCauldron): not resolved: list index out of range
+  Vent plug / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Payload port nut: mesh check: surfaces 0.00 mm apart, overlap 68.37 mm3
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port blank / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Payload port nut / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster port vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd horizontal / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / M3x16 A2 screw: not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Thruster stbd vertical / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Clamp ring upper fwd: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate port / Clamp ring lower fwd: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate port / Clamp ring upper aft: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate port / Clamp ring lower aft: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate port / M4x14 A2 screw: not resolved: list index out of range
+  Side plate port / M4x14 A2 screw: not resolved: list index out of range
+  Side plate port / M4x14 A2 screw: not resolved: list index out of range
+  Side plate port / M4x14 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / M3x16 A2 screw: not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate port / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Clamp ring upper fwd: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate stbd / Clamp ring lower fwd: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate stbd / Clamp ring upper aft: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate stbd / Clamp ring lower aft: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Side plate stbd / M4x14 A2 screw: not resolved: list index out of range
+  Side plate stbd / M4x14 A2 screw: not resolved: list index out of range
+  Side plate stbd / M4x14 A2 screw: not resolved: list index out of range
+  Side plate stbd / M4x14 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / M3x16 A2 screw: not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Side plate stbd / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Foam deck: mesh check: surfaces 0.60 mm apart, overlap 0.00 mm3
+  Deck casing / Sail: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Deck casing / Tether clamp base: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Deck casing / Clamp ring upper fwd: mesh check: surfaces 0.01 mm apart, overlap 0.00 mm3
+  Deck casing / Clamp ring upper aft: mesh check: surfaces 0.01 mm apart, overlap 0.00 mm3
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / M3x20 A2 screw: not resolved: list index out of range
+  Deck casing / M3x20 A2 screw: not resolved: list index out of range
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / M3x12 A2 screw: not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Deck casing / Wire harness (CableCauldron): not resolved: list index out of range
+  Sail / M3x12 A2 screw: not resolved: list index out of range
+  Sail / M3x12 A2 screw: not resolved: list index out of range
+  Tether clamp base / M3x20 A2 screw: not resolved: list index out of range
+  Tether clamp base / M3x20 A2 screw: not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp base / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / M3x20 A2 screw: not resolved: list index out of range
+  Tether clamp cap / M3x20 A2 screw: not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Tether clamp cap / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Clamp ring lower fwd: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Keel tray / Clamp ring lower aft: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Keel tray / Ballast 200g 1: mesh check: surfaces 0.01 mm apart, overlap 1134.74 mm3
+  Keel tray / Ballast 200g 2: mesh check: surfaces 0.02 mm apart, overlap 1142.26 mm3
+  Keel tray / M3x12 A2 screw: not resolved: list index out of range
+  Keel tray / M3x12 A2 screw: not resolved: list index out of range
+  Keel tray / M3x12 A2 screw: not resolved: list index out of range
+  Keel tray / M3x12 A2 screw: not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Keel tray / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Sled bulkhead: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Battery cradle: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Ethernet bridge: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Camera mast: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Raspberry Pi Zero 2 W: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Raspberry Pi Zero 2 W: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / ESP32 DevKit V1: mesh check: surfaces 0.01 mm apart
+  Sled deck / ESP32 DevKit V1: mesh check: surfaces 0.01 mm apart
+  Sled deck / ESP32 DevKit V1: mesh check: surfaces 0.01 mm apart
+  Sled deck / LM2596 buck: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / GY-521 IMU: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Bus POS WAGO 221-415: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Bus NEG WAGO 221-415: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Sled deck / Fuse holder: mesh check: surfaces 0.11 mm apart
+  Sled deck / Battery cell 2: mesh check: surfaces 1.84 mm apart, overlap 0.00 mm3
+  Sled deck / Battery cell 4: mesh check: surfaces 2.12 mm apart, overlap 0.00 mm3
+  Sled deck / Battery cell 6: mesh check: surfaces 1.85 mm apart, overlap 0.00 mm3
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M3x8 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / M2x6 steel screw: not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled deck / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / M3x8 steel screw: not resolved: list index out of range
+  Sled bulkhead / M3x8 steel screw: not resolved: list index out of range
+  Sled bulkhead / M3x8 steel screw: not resolved: list index out of range
+  Sled bulkhead / M3x8 steel screw: not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Sled bulkhead / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cradle / Camera mast: mesh check: surfaces 0.00 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 1: mesh check: surfaces 0.10 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 2: mesh check: surfaces 2.20 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 3: mesh check: surfaces 0.10 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 4: mesh check: surfaces 2.19 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 5: mesh check: surfaces 0.10 mm apart, overlap 0.00 mm3
+  Battery cradle / Battery cell 6: mesh check: surfaces 2.20 mm apart, overlap 0.00 mm3
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Battery cradle / M3x8 steel screw: not resolved: list index out of range
+  Ethernet bridge / wire W55 TETHER LOOP: not resolved: list index out of range
+  Ethernet bridge / Battery cell 2: mesh check: surfaces 1.80 mm apart, overlap 0.00 mm3
+  Ethernet bridge / Battery cell 4: mesh check: surfaces 2.30 mm apart, overlap 0.00 mm3
+  Ethernet bridge / Battery cell 6: mesh check: surfaces 1.80 mm apart, overlap 0.00 mm3
+  Ethernet bridge / M3x8 steel screw: not resolved: list index out of range
+  Ethernet bridge / M3x8 steel screw: not resolved: list index out of range
+  Ethernet bridge / M3x8 steel screw: not resolved: list index out of range
+  Ethernet bridge / M3x8 steel screw: not resolved: list index out of range
+  Ethernet bridge / M3x4 steel screw: not resolved: list index out of range
+  Ethernet bridge / M3x4 steel screw: not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  Ethernet bridge / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / wire W55 TETHER LOOP: not resolved: list index out of range
+  wire W55 TETHER LOOP / M3x4 steel screw: not resolved: list index out of range
+  wire W55 TETHER LOOP / M3x4 steel screw: not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  Camera mast / Camera Module 3 Wide: mesh check: surfaces 0.08 mm apart
+  Camera mast / M3x8 steel screw: not resolved: list index out of range
+  Camera mast / M3x8 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / M3x8 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / M2x6 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / M2x6 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / M2x6 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / M2x6 steel screw: not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  Raspberry Pi Zero 2 W / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / M2x6 steel screw: not resolved: list index out of range
+  ESP32 DevKit V1 / M2x6 steel screw: not resolved: list index out of range
+  ESP32 DevKit V1 / M2x6 steel screw: not resolved: list index out of range
+  ESP32 DevKit V1 / M2x6 steel screw: not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  ESP32 DevKit V1 / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / M3x8 steel screw: not resolved: list index out of range
+  LM2596 buck / M3x8 steel screw: not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  LM2596 buck / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / M2x6 steel screw: not resolved: list index out of range
+  GY-521 IMU / M2x6 steel screw: not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  GY-521 IMU / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / M3x4 steel screw: not resolved: list index out of range
+  wire W55 TETHER LOOP / M3x4 steel screw: not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  wire W55 TETHER LOOP / Wire harness (CableCauldron): not resolved: list index out of range
+  Camera Module 3 Wide / M2x6 steel screw: not resolved: list index out of range
+  Camera Module 3 Wide / M2x6 steel screw: not resolved: list index out of range
+  Camera Module 3 Wide / M2x6 steel screw: not resolved: list index out of range
+  Camera Module 3 Wide / M2x6 steel screw: not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus POS WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Bus NEG WAGO 221-415 / Wire harness (CableCauldron): not resolved: list index out of range
+  Fuse holder / Wire harness (CableCauldron): not resolved: list index out of range
+  Fuse holder / Wire harness (CableCauldron): not resolved: list index out of range
+  Fuse holder / Wire harness (CableCauldron): not resolved: list index out of range
+  Fuse holder / Wire harness (CableCauldron): not resolved: list index out of range
+  Fuse holder / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper fwd / Epdm pad upper fwd: mesh check: surfaces 0.00 mm apart, overlap 7.70 mm3
+  Clamp ring upper fwd / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring upper fwd / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring upper fwd / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring upper fwd / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring upper fwd / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring upper fwd / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / Epdm pad lower fwd: mesh check: surfaces 0.00 mm apart, overlap 10.40 mm3
+  Clamp ring lower fwd / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring lower fwd / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / Epdm pad upper aft: mesh check: surfaces 0.00 mm apart, overlap 7.70 mm3
+  Clamp ring upper aft / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring upper aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Epdm pad lower aft: mesh check: surfaces 0.00 mm apart, overlap 10.40 mm3
+  Clamp ring lower aft / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / M4x14 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / M4x18 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / M3x12 A2 screw: not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Clamp ring lower aft / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Penetrator nut port_h: mesh check: surfaces 0.00 mm apart, overlap 30.91 mm3
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Penetrator nut port_v: mesh check: surfaces 0.00 mm apart, overlap 30.91 mm3
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut port_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Penetrator nut stbd_h: mesh check: surfaces 0.01 mm apart, overlap 30.91 mm3
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_h / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Penetrator nut stbd_v: mesh check: surfaces 0.00 mm apart, overlap 30.91 mm3
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Penetrator nut stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  ESC stbd_v / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 1 / Battery cell 2: boxes do not touch, clear
+  Battery cell 1 / Battery cell 3: boxes do not touch, clear
+  Battery cell 1 / Battery cell 4: boxes do not touch, clear
+  Battery cell 2 / Battery cell 3: boxes do not touch, clear
+  Battery cell 2 / Battery cell 4: boxes do not touch, clear
+  Battery cell 3 / Battery cell 4: boxes do not touch, clear
+  Battery cell 3 / Battery cell 5: boxes do not touch, clear
+  Battery cell 3 / Battery cell 6: boxes do not touch, clear
+  Battery cell 4 / Battery cell 5: boxes do not touch, clear
+  Battery cell 4 / Battery cell 6: boxes do not touch, clear
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 4 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 5 / Battery cell 6: boxes do not touch, clear
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Battery cell 6 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  Ballast 200g 2 / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x14 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x16 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M4x18 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x20 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x12 A2 screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x4 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M2x6 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+  M3x8 steel screw / Wire harness (CableCauldron): not resolved: list index out of range
+
+MECHVANE CHECKS 0.2.0, profile fdm_0.4, each printed part in its print direction
+  clamp_ring_upper   hole_edge_distance fail x5, hole_edge_distance ok x4, min_wall_thickness fail x1, min_wall_thickness ok x8, printability warn x3, thread_depth warn x2
+  clamp_ring_lower   hole_edge_distance fail x5, hole_edge_distance ok x2, min_wall_thickness fail x1, min_wall_thickness ok x6, thread_depth warn x4
+  side_plate         hole_edge_distance fail x10, hole_edge_distance ok x10, min_wall_thickness ok x20, printability fail x8, thread_depth warn x8
+  deck_casing        hole_edge_distance ok x24, min_wall_thickness ok x24, printability fail x6, printability warn x4
+  sail               hole_edge_distance fail x3, hole_edge_distance ok x2, min_wall_thickness ok x5
+  keel_tray          hole_edge_distance fail x4, hole_edge_distance ok x8, min_wall_thickness ok x12, printability fail x4, thread_depth warn x4
+  tether_clamp_base  hole_edge_distance ok x4, min_wall_thickness ok x4
+  tether_clamp_cap   hole_edge_distance fail x2, hole_edge_distance ok x4, min_wall_thickness ok x6, printability warn x2, thread_depth warn x2
+  sled_deck          hole_edge_distance fail x12, hole_edge_distance ok x10, min_wall_thickness fail x9, min_wall_thickness ok x15, printability fail x1
+  sled_bulkhead      hole_edge_distance fail x4, min_wall_thickness ok x5, thread_depth warn x2
+  battery_cradle     hole_edge_distance fail x4, hole_edge_distance ok x2, min_wall_thickness ok x6, thread_depth warn x6
+  ethernet_bridge    hole_edge_distance fail x8, hole_edge_distance ok x2, min_wall_thickness fail x8, min_wall_thickness ok x6, printability fail x6
+  w5500_shim         hole_edge_distance fail x2, min_wall_thickness fail x1, min_wall_thickness ok x2
+  camera_mast        hole_edge_distance fail x2, hole_edge_distance ok x4, min_wall_thickness fail x4, min_wall_thickness ok x2
+  fit_coupon         hole_edge_distance fail x1, hole_edge_distance ok x16, min_wall_thickness ok x17, thread_depth fail x2, thread_depth warn x4
