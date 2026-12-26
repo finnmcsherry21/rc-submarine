@@ -1,16 +1,18 @@
 MECHVANE CHECKS 0.2.0, profile fdm_0.4, each printed part in its print direction
   clamp_ring_upper   hole_edge_distance fail x5, hole_edge_distance ok x4, min_wall_thickness fail x1, min_wall_thickness ok x8, printability warn x3, thread_depth warn x2
   clamp_ring_lower   hole_edge_distance fail x5, hole_edge_distance ok x2, min_wall_thickness fail x1, min_wall_thickness ok x6, thread_depth warn x4
-  side_plate         hole_edge_distance fail x10, hole_edge_distance ok x10, min_wall_thickness ok x20, printability fail x8, thread_depth warn x8
-  deck_casing        hole_edge_distance ok x24, min_wall_thickness ok x24, printability fail x6, printability warn x4
+  side_plate         hole_edge_distance fail x6, hole_edge_distance ok x14, min_wall_thickness ok x20, printability fail x8, thread_depth warn x8
+  deck_casing        hole_edge_distance ok x24, min_wall_thickness ok x24, printability fail x7, printability warn x4
   sail               hole_edge_distance fail x3, hole_edge_distance ok x2, min_wall_thickness ok x5
-  keel_tray          hole_edge_distance fail x4, hole_edge_distance ok x8, min_wall_thickness ok x12, printability fail x4, thread_depth warn x4
-  tether_clamp_base  hole_edge_distance ok x4, min_wall_thickness ok x4
-  tether_clamp_cap   hole_edge_distance fail x2, hole_edge_distance ok x4, min_wall_thickness ok x6, printability warn x2, thread_depth warn x2
-  sled_deck          hole_edge_distance fail x12, hole_edge_distance ok x10, min_wall_thickness fail x9, min_wall_thickness ok x15, printability fail x1
+  keel_tray          hole_edge_distance fail x4, hole_edge_distance ok x4, min_wall_thickness ok x8, printability fail x4, thread_depth warn x4
+  tether_clamp_base  hole_edge_distance fail x3, hole_edge_distance ok x3, min_wall_thickness ok x6
+  tether_clamp_cap   hole_edge_distance fail x5, hole_edge_distance ok x4, min_wall_thickness ok x9, printability fail x3, thread_depth warn x3
+  sled_deck          hole_edge_distance fail x16, hole_edge_distance ok x7, min_wall_thickness ok x23, printability fail x1
   sled_bulkhead      hole_edge_distance fail x4, min_wall_thickness ok x5, thread_depth warn x2
   battery_cradle     hole_edge_distance fail x4, hole_edge_distance ok x2, min_wall_thickness ok x6, thread_depth warn x6
-  ethernet_bridge    hole_edge_distance fail x8, hole_edge_distance ok x2, min_wall_thickness fail x8, min_wall_thickness ok x6, printability fail x6
-  w5500_shim         hole_edge_distance fail x2, min_wall_thickness fail x1, min_wall_thickness ok x2
-  camera_mast        hole_edge_distance fail x2, hole_edge_distance ok x4, min_wall_thickness fail x4, min_wall_thickness ok x2
-  fit_coupon         hole_edge_distance fail x1, hole_edge_distance ok x16, min_wall_thickness ok x17, thread_depth fail x2, thread_depth warn x4
+  ethernet_bridge    hole_edge_distance fail x8, hole_edge_distance ok x2, min_wall_thickness ok x10, printability fail x10
+  w5500_shim         hole_edge_distance fail x2, min_wall_thickness ok x2
+  camera_mast        hole_edge_distance ok x6, min_wall_thickness ok x6
+  buck_b_bracket     hole_edge_distance fail x4, min_wall_thickness fail x2, min_wall_thickness ok x2, printability fail x9, thread_depth warn x1
+  prop_guard         hole_edge_distance fail x4, min_wall_thickness fail x2, min_wall_thickness ok x2, thread_depth warn x3
+  fit_coupon         hole_edge_distance fail x4, hole_edge_distance ok x13, min_wall_thickness ok x17, thread_depth fail x2, thread_depth warn x4

@@ -12,7 +12,8 @@ DS={'br_3in_acrylic_tube_240':(442,'ds'),'br_3in_locking_flange':(81,'ds'),'br_3
  'apisqueen_u2_mini_thruster':(210,'ds'),'br_basic_esc_r3':(16.3,'ds'),'br_ballast_200g':(200,'ds'),'cell_18650':(46,'ds'),
  'raspberry_pi_zero_2_w':(16,'est'),'esp32_devkit_v1_30pin':(10,'est'),'lm2596_buck':(11,'est'),'gy521_mpu6050':(2,'est'),'w5500_module':(12,'est'),
  'raspberry_pi_camera_module_3_wide':(4,'est'),'wago_221_415':(5,'est'),'fuse_holder_keystone_3568':(4,'est')}
-DRY_SIDE=('sled_','battery_cradle','ethernet_bridge','w5500_shim','camera_mast')
+DRY_SIDE=('sled_','battery_cradle','ethernet_bridge','w5500_shim','camera_mast','buck_b_bracket','sos_leak_board','cap_1000uf')
+OWN={'sos_leak_board':(5,'est'),'cap_1000uf_1':(2.5,'est'),'cap_1000uf_2':(2.5,'est')}   # bought parts drawn as simple native bodies
 HULL=('br_3in_','br_wetlink','br_m10','br_vent')
 rows=[]
 def add(name,group,m,vol,cg,cb,src,wet): rows.append(dict(name=name,group=group,mass=float(m),vol=float(vol),cg=list(map(float,cg)),cb=list(map(float,cb)),src=src,wet=wet))
@@ -23,6 +24,7 @@ for n,f,M in BA.ITEMS:
     v=abs(m.volume)/1000; c=m.center_mass if m.is_watertight else m.bounds.mean(0); wet=not(k.startswith(DRY_SIDE) or k in DS and not k.startswith('br_3in') and k not in('apisqueen_u2_mini_thruster','br_ballast_200g'))
     if k.startswith(HULL):
         hull.append(m); mass,src=DS.get(k,(v*AL,'vol')); add(n,'Pressure hull',mass,0,c,c,src,False); continue
+    if k in OWN: add(n,'Electronics',OWN[k][0],0,c,c,OWN[k][1],False); continue
     if own:
         rho=XPS if 'foam' in k else EPDM if 'epdm' in k else PLA; mass=FILL.get(k,v*rho); g='Foam' if 'foam' in k else 'Printed, wet' if wet else 'Printed, dry'
         add(n,g,mass,v,c,c,'slice' if k in FILL else 'vol',wet)
@@ -44,11 +46,12 @@ V=occ.sum()*h**3/1000; cb=np.array([X[occ].mean(),Y[occ].mean(),Z[occ].mean()]);
 for s,L,pts,d,w in BA.F:
     r=float(s[1:])/2; v=(np.pi*r*r*L*.9+np.pi*(1.75*r)**2*2*r*.85)/1000
     for p in pts: add('%sx%d'%(s,L),'Fasteners',v*SS,v if w else 0,p,p,'vol',bool(w))
+for x in BA.BALLAST: add('M4 lock nut','Fasteners',1.1,.14,(x,0,-54),(x,0,-54),'est',True)
 # harness, g per m
 GM={16:19,18:12.5,20:8,22:5,26:2.2}
 if os.path.exists(ROOT+'/cad/harness_paths.json'):
     for w in json.load(open(ROOT+'/cad/harness_paths.json')):
-        C=np.array(w['ctrl']); c=C.mean(0); L=w['length_mm']/1000; e=w['ext']; g=(65 if w['cores']==3 else 12) if w['cores']>1 else GM[w['awg']]
+        C=np.array(w['ctrl']); c=C.mean(0); L=w['length_mm']/1000; e=w['ext']; g=(65 if w['cores']==3 else 43 if w['od']>5 else 9) if w['cores']>1 else GM[w['awg']]
         if w['name']=='TETHER OUT': continue
         if w['cores']==3: add(w['name'],'Thrusters',0,np.pi*(w['od']/2)**2*L,c,c,'vol',True)      # cable mass already in the 210 g
         else: add(w['name'],'Wiring',g*L,np.pi*(w['od']/2)**2*L if e else 0,c,c,'est',e)

@@ -1,43 +1,76 @@
-group,item,part_number,need,owned,to_buy,unit_usd,line_usd,source,use
-Pressure hull,3 in cast acrylic locking tube 240 mm,BR-102649-240,1,0,1,200.00,200.00,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-locking-tube-r1-vp/,Pressure hull; rated 150 m
-Pressure hull,3 in locking flange (includes locking cord and O-rings),BR-100647,2,0,2,44.00,88.00,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-flange-vp/,Forward and aft tube ends
-Pressure hull,3 in aluminum end cap 7 x M10 (includes screws),BR-100949-007,1,0,1,20.00,20.00,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-end-cap-vp/,Aft bulkhead
-Pressure hull,3 in polycarbonate dome (includes retaining ring and screws),BR-101059,1,0,1,38.00,38.00,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-end-cap-vp/,Forward camera window; rated 750 m
-Penetrators,WetLink penetrator M10-4.5mm-HC,BR-100870-145,1,0,1,15.00,15.00,https://bluerobotics.com/store/cables-connectors/penetrators/wlp-vp/,Slim tether
-Penetrators,WetLink penetrator M10-7.5mm-HC,BR-100870-175,4,0,4,15.00,60.00,https://bluerobotics.com/store/cables-connectors/penetrators/wlp-vp/,Four thruster cables
-Penetrators,WetLink penetrator blank M10,BR-100434-010,1,0,1,7.00,7.00,https://bluerobotics.com/store/cables-connectors/wlp-blank/,Spare payload port (CAD shows the older M10 blank)
-Penetrators,M10 enclosure vent and plug,BR-100783,1,0,1,14.00,14.00,https://bluerobotics.com/store/watertight-enclosures/enclosure-tools-supplies/vent-asm-r1/,Vent and vacuum test (CAD shows the older vent plug)
-Tether,Fathom Slim tether 4 pair 26 AWG 4.0 mm per metre,BR-100987,10,0,10,9.00,90.00,https://bluerobotics.com/store/cables-connectors/cables/fathom-rov-tether-by-the-meter/,Ethernet link to the surface; 10 m assumed
-Propulsion,APISQUEEN U2 mini thruster without ESC,U2 mini CW/CCW,4,0,4,32.00,128.00,https://www.underwaterthruster.com/products/apisqueen-u2-mini-underwater-thruster-2-1kg-thrust-16v-130w,2 horizontal and 2 vertical thrusters
-Propulsion,Basic ESC 30 A,BESC30-R3,4,0,4,44.00,176.00,https://bluerobotics.com/store/thrusters/speed-controllers/besc30-r3/,One per thruster
-Power,Samsung 30Q 18650 cell,INR18650-30Q,6,0,6,4.99,29.94,https://www.18650batterystore.com/products/samsung-30q,3S2P pack
-Power,3S 20 A BMS protection board (pack),generic,1,0,1,5.99,5.99,https://www.amazon.com/s?k=3s+18650+bms+20a,Pack protection; pack of 4
-Power,12.6 V 3S charger,generic,1,0,1,11.99,11.99,https://www.amazon.com/s?k=12.6v+3a+lithium+charger+5.5x2.1,Charging the pack outside the hull
-Electronics,Raspberry Pi Zero 2 W,SC1146,1,0,1,17.25,17.25,https://www.pishop.us/product/raspberry-pi-zero-2-w/,Video and tether link
-Electronics,Raspberry Pi Camera Module 3 Wide,SC0873,1,0,1,38.50,38.50,https://www.pishop.us/product/raspberry-pi-camera-module-3-wide/,Forward camera
-Electronics,Pi Zero mini camera cable,SC0004,1,0,1,2.45,2.45,https://www.pishop.us/product/raspberry-pi-zero-mini-camera-cable-38mm/,Camera to Pi
-Electronics,W5500 Ethernet module,HiLetgo W5500,1,0,1,10.49,10.49,https://www.amazon.com/s?k=w5500+ethernet+module,SPI Ethernet for the Pi
-Electronics,Blue Robotics SOS leak sensor,BR-101072,1,0,1,38.00,38.00,https://bluerobotics.com/store/sensors-cameras/leak-sensor/sos-leak-sensor/,Leak probe at the tube low point
-Electronics,ESP32 DevKit V1 Type-C,,1,1,0,0.00,0.00,inventory,Thruster control and leak input
-Electronics,GY-521 MPU-6050 IMU,,1,1,0,0.00,0.00,inventory,Attitude
-Electronics,LM2596 buck converter,,1,5,0,0.00,0.00,inventory,5 V for Pi and ESP32
-Electronics,1:4 lever wire connector (WAGO 221 style),,2,2,0,0.00,0.00,inventory,Positive and negative buses (CAD shows WAGO 221-415)
-Electronics,Mini blade fuse for the Keystone 3568 holder,,1,0,1,,,not priced,Main fuse; the owned blade fuses are the larger ATO size
-Fasteners wet,M4x14 A2 socket head screw,,8,0,8,,,not priced,Clamp rings to side plates
-Fasteners wet,M4x18 A2 socket head screw,,4,0,4,,,not priced,Upper to lower clamp rings
-Fasteners wet,M3x16 A2 socket head screw,,16,0,16,,,not priced,Side plates and thrusters
-Fasteners wet,M3x12 A2 socket head screw,,22,0,22,,,not priced,Flange retaining rings; keel; sail; tether clamp
-Fasteners wet,M3x20 A2 socket head screw,,2,0,2,,,not priced,Tether clamp
-Fasteners dry,M3x8 socket head screw 12.9,,16,20,0,0.00,0.00,inventory,Sled and internals
-Fasteners dry,M3x4 socket head screw 12.9,,2,20,0,0.00,0.00,inventory,Ethernet bridge
-Fasteners dry,M2x6 socket head screw 12.9,,14,20,0,0.00,0.00,inventory,Pi; ESP32; IMU; camera
-Inserts,M4x6x6 heat-set insert,,12,22,0,0.00,0.00,inventory,Clamp rings
-Inserts,M3x6x4.2 heat-set insert,,10,30,0,0.00,0.00,inventory,Clamp rings and sail
-Inserts,M3x8x4.2 heat-set insert,,2,30,0,0.00,0.00,inventory,Tether clamp base
-Inserts,M3x4x4.2 heat-set insert,,4,30,0,0.00,0.00,inventory,Sled deck and camera mast
-Inserts,M2x4x3.2 heat-set insert,,10,30,0,0.00,0.00,inventory,Sled deck boards
-Ballast,Stainless ballast weight 200 g,BALLAST-200G-R2,2,0,2,14.00,28.00,https://bluerobotics.com/store/watertight-enclosures/ballast/ballast-200g-r2-rp/,Keel tray
-Buoyancy,XPS foam sheet 1 in (pack),LuckyFoam,1,0,1,20.56,20.56,https://www.amazon.com/s?k=xps+foam+board+1+inch,Foam deck and saddle; cut and sanded
-Buoyancy,1 mm EPDM sheet for clamp pads,,4,0,4,,,not priced,Clamp ring pads
-Wiring,Silicone hookup wire 16-26 AWG,,1,0,1,19.98,19.98,https://www.amazon.com/s?k=silicone+wire+16awg,Internal harness; owned Dupont wire is too thin for power
-Printed,PLA filament (497 g including fit coupon),,1,1,0,0.00,0.00,inventory,Three plates
+Status,Group,Item,Part number,Need,Owned,Order qty,Unit price USD,Subtotal USD,Use,URL
+Buy,Pressure hull,"3 in cast acrylic locking tube, 240 mm",BR-102649-240,1,0,1,200.00,200.00,"Pressure hull, rated 150 m",https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-locking-tube-r1-vp/
+Buy,Pressure hull,"3 in locking flange, with cord and O-rings",BR-100647,2,0,2,44.00,88.00,"Both tube ends, double radial O-ring",https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-flange-vp/
+Buy,Pressure hull,"3 in aluminum end cap, 7 x M10",BR-100949-007,1,0,1,20.00,20.00,Aft bulkhead,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-end-cap-vp/
+Buy,Pressure hull,3 in polycarbonate dome,BR-101059,1,0,1,38.00,38.00,Camera window,https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-end-cap-vp/
+Buy,Penetrators,WetLink penetrator M10-7.5mm-HC,BR-100870-175,5,0,5,15.00,75.00,4 thruster cables and the tether,https://bluerobotics.com/store/cables-connectors/penetrators/wlp-vp/
+Buy,Penetrators,WetLink blank M10,BR-100434-010,1,0,1,7.00,7.00,Spare port,https://bluerobotics.com/store/cables-connectors/wlp-blank/
+Buy,Penetrators,M10 enclosure vent and plug,BR-100783,1,0,1,14.00,14.00,Vent and vacuum port,https://bluerobotics.com/store/watertight-enclosures/enclosure-tools-supplies/vent-asm-r1/
+Buy,Tether and backup link,"Fathom ROV tether, 4 pair 26 AWG, 7.6 mm, per metre",BR-100987,10 m,0,10,9.00,90.00,"Ethernet on pairs 1 and 2, backup serial on pairs 3 and 4",https://bluerobotics.com/store/cables-connectors/cables/fathom-rov-tether-by-the-meter/
+Buy,Tether and backup link,"CP2102 USB to serial adapter, 3.3 V",CP2102,1,0,1,5.99,5.99,Surface end of the backup serial link,https://www.amazon.com/dp/B0GRGLQXC6
+Buy,Tether and backup link,RJ45 plugs and crimp tool kit,,2 plugs,0,1,19.99,19.99,Tether ends,https://www.walmart.com/ip/21211051016
+Buy,Propulsion,APISQUEEN U2 mini thruster,U2 mini,4,0,4,32.00,128.00,"2 horizontal, 2 vertical",https://www.underwaterthruster.com/products/apisqueen-u2-mini-underwater-thruster-2-1kg-thrust-16v-130w
+Buy,Propulsion,Basic ESC 30 A,BESC30-R3,4,0,4,44.00,176.00,One per thruster,https://bluerobotics.com/store/thrusters/speed-controllers/besc30-r3/
+Buy,Power,Samsung 30Q 18650 cell,INR18650-30Q,6,0,6,4.99,29.94,3S2P pack,https://www.18650batterystore.com/products/samsung-30q
+Buy,Power,"3S 20 A battery protection board, 4 pack",generic,1,0,1,5.99,5.99,Pack protection and balance,https://www.amazon.com/dp/B0BC75H2F7
+Buy,Power,Pure nickel strip and insulating tape,generic,1,0,1,7.49,7.49,Cell links,https://www.amazon.com/dp/B0B23T3LP4
+Buy,Power,Handheld 18650 spot welder,generic,1,0,1,31.99,31.99,Cell links; do not solder on cells,https://www.amazon.com/dp/B0F5MD48YF
+Buy,Power,12.6 V 3 A lithium charger,generic,1,0,1,16.90,16.90,Charging with the sled out of the hull,https://www.amazon.com/dp/B096ZJ28MZ
+Buy,Power,Keystone 3568 mini blade fuse holder,3568-20,3,0,3,1.45,4.35,"F1 thrusters, F2 Pi rail, F3 ESP32 rail",https://www.digikey.com/en/products/detail/keystone-electronics/3568-20/9921801
+Buy,Power,"Mini blade fuse kit, 120 pieces",generic,"15 A x1, 3 A x2",0,1,8.09,8.09,"F1 15 A, F2 and F3 3 A; the rest are spares",https://www.amazon.com/dp/B0DHCCWKCC
+Buy,Power,"SB560 Schottky diode, 60 V 5 A",SB560-T,2,0,2,0.97,1.94,"D1 and D2, keep each logic rail up in a sag",https://www.digikey.com/en/products/detail/diodes-incorporated/SB560-T/1934262
+Buy,Electronics,Raspberry Pi Zero 2 W,SC1146,1,0,1,17.25,17.25,Video and Ethernet link,https://www.pishop.us/product/raspberry-pi-zero-2-w/
+Buy,Electronics,Raspberry Pi Camera Module 3 Wide,SC0873,1,0,1,38.50,38.50,Forward camera,https://www.pishop.us/product/raspberry-pi-camera-module-3-wide/
+Buy,Electronics,"Pi Zero camera cable, 22 to 15 pin, 300 mm",generic,1,0,1,4.99,4.99,The path in the CAD is about 215 mm,https://www.amazon.com/dp/B07H3L3LM2
+Buy,Electronics,W5500 SPI Ethernet module,W5500,1,0,1,9.49,9.49,Pi to tether,https://www.amazon.com/dp/B0FZ8T1RBL
+Buy,Electronics,"microSD card, 32 GB",generic,1,0,1,22.99,22.99,Pi storage,https://www.amazon.com/dp/B0HKPVDF2T
+Buy,Leak detection,SOS leak sensor with 4 probes,BR-101072,1,0,1,38.00,38.00,"Channel A, one probe at each end",https://bluerobotics.com/store/sensors-cameras/leak-sensor/sos-leak-sensor/
+Buy,Wet fasteners (A2 stainless),M3x12 socket head screw,DIN 912,22,0,25,0.15,3.75,"Flanges, keel, sail, tether clamp",https://macdonaldindustrial.com/product/m3-0-5x12mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-full-thread/
+Buy,Wet fasteners (A2 stainless),M3x16 socket head screw,DIN 912,16,0,20,0.16,3.20,Side plates and thrusters,https://macdonaldindustrial.com/product/m3-0-5x16mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-full-thread/
+Buy,Wet fasteners (A2 stainless),M3x20 socket head screw,DIN 912,3,0,5,0.15,0.75,Tether saddle cap,https://macdonaldindustrial.com/product/m3-0-5x20mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-full-thread/
+Buy,Wet fasteners (A2 stainless),M4x14 socket head screw,DIN 912,8,0,10,0.26,2.60,Clamp rings to side plates,https://macdonaldindustrial.com/product/m4-0-7x14mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-full-thread/
+Buy,Wet fasteners (A2 stainless),M4x18 socket head screw,DIN 912,4,0,5,0.21,1.05,Upper to lower clamp rings,https://macdonaldindustrial.com/product/m4-0-7x18mm-metric-socket-head-cap-screw-a2-stainless-steel-din-912-full-thread/
+Buy,Wet fasteners (A2 stainless),M4x20 socket head screw,DIN 912,2,0,4,0.13,0.52,Captive ballast,https://www.nutty.com/m4-x-0-7-x-20-socket-head-cap-screw-a2-stainless-steel-din-912/
+Buy,Wet fasteners (A2 stainless),M4 nylon insert lock nut,DIN 985,2,0,4,0.13,0.52,Captive ballast,https://onesourcesupplyco.com/products/m4-x-0-7-coarse-din-985-18-8-a2-stainless-steel-nylon-insert-lock-nut
+Buy,Ballast and buoyancy,"Stainless ballast weight, 200 g",BALLAST-200G-R2,2,0,2,14.00,28.00,Keel,https://bluerobotics.com/store/watertight-enclosures/ballast/ballast-200g-r2-rp/
+Buy,Ballast and buoyancy,"XPS foam panel, 1 in x 2 ft x 2 ft",Foamular NGX 9WE,1,0,1,12.12,12.12,Foam deck and saddle; the saddle is two glued layers,https://partnersupplyusa.com/products/owens-corning-9we-owens-corning-foamular-ngx-project-panel-xps-rigid-foam-board-insulation-1-in-x-2-ft-x-2-ft
+Buy,Ballast and buoyancy,"Silicone sheet, 1 mm, adhesive back, 3 pack",generic,1,0,1,16.49,16.49,Clamp ring pads,https://www.amazon.com/dp/B0FR8RZ64B
+Buy,Wire and consumables,"Silicone wire 16 AWG, red and black",generic,0.2 m,0,1,8.88,8.88,"Pack, F1 and buses",https://www.amazon.com/dp/B0746HRVZP
+Buy,Wire and consumables,"Silicone wire 18 AWG, red and black",generic,0.5 m,0,1,7.99,7.99,ESC feeds,https://www.amazon.com/dp/B075L5WL4Y
+Buy,Wire and consumables,"Silicone wire 20 AWG, colour kit",generic,1 m,0,1,19.98,19.98,"Both logic feeds, also the 22 AWG runs",https://www.amazon.com/dp/B06Y5JBW8B
+Buy,Wire and consumables,Solder and flux,generic,1,0,1,8.59,8.59,All joints,https://www.amazon.com/dp/B0BKZKX4GK
+Buy,Wire and consumables,Adhesive lined heat shrink kit,generic,1,0,1,12.74,12.74,"All joints, tether splice",https://www.walmart.com/ip/18599268774
+Buy,Wire and consumables,"Molykote 111 silicone grease, 6 g",Molykote 111,1,0,1,3.00,3.00,O-rings,https://clivecoffee.com/products/dow-111-food-safe-lubricant
+Buy,Wire and consumables,Silica gel packs,generic,1,0,1,7.79,7.79,Stops dome fog,https://www.amazon.com/dp/B00DNRI6HQ
+Buy,Wire and consumables,Zip ties,generic,1,0,1,4.99,4.99,"Prop guards, cables, tether saddle",https://www.amazon.com/dp/B07P6JDW9L
+Buy,Assembly and test tools,"WetLink plug wrench, 14 mm",BR-100369-014,1,0,1,18.00,18.00,Penetrator plugs,https://bluerobotics.com/store/cables-connectors/tools/wlp-plug-wrench-vp/
+Buy,Assembly and test tools,"WetLink bulkhead wrench, M10",BR-100977-010,1,0,1,18.00,18.00,Penetrator bodies,https://bluerobotics.com/store/cables-connectors/tools/wlp-bulkhead-wrench/
+Buy,Assembly and test tools,Vacuum plug,BR-101118,1,0,1,8.00,8.00,Connects the pump to the vent port,https://bluerobotics.com/store/watertight-enclosures/enclosure-tools-supplies/vacuum-plug/
+Buy,Assembly and test tools,Hand vacuum pump with gauge,generic,1,0,1,19.99,19.99,Leak test before every dive,https://www.amazon.com/dp/B0H68TS4CN
+Owned,Inventory,ESP32 DevKit V1 Type-C,,1,1,0,0.00,0.00,"Thruster control, second leak input, backup link",
+Owned,Inventory,GY-521 MPU-6050 module,,1,1,0,0.00,0.00,Attitude,
+Owned,Inventory,LM2596 buck converter,,2,5,0,0.00,0.00,"Buck A for the Pi, buck B for the ESP32",
+Owned,Inventory,1000 uF 25 V capacitor,,2,10,0,0.00,0.00,C1 and C2 hold-up,
+Owned,Inventory,1:4 lever wire connector,,2,2,0,0.00,0.00,"Positive and negative buses, five ports each",
+Owned,Inventory,"Resistors (100k, 22k, 470 ohm)",,5,120 mixed,0,0.00,0.00,"Battery divider, backup link; check the values are in the kit",
+Owned,Inventory,Dupont wire,,29,1000,0,0.00,0.00,All 26 AWG signal runs,
+Owned,Inventory,DC barrel jack to wires,,1,1,0,0.00,0.00,Charge lead on the pack,
+Owned,Inventory,PLA filament,,618 g,on hand,0,0.00,0.00,5 plates,
+Owned,Inventory,Electrical tape,,1,1,0,0.00,0.00,Insulation,
+Owned,Inventory,M2x4 screw 12.9,,2,20,0,0.00,0.00,Dry side only,
+Owned,Inventory,M2x6 screw 12.9,,10,20,0,0.00,0.00,Dry side only,
+Owned,Inventory,M2x8 screw 12.9,,2,20,0,0.00,0.00,Dry side only,
+Owned,Inventory,M3x4 screw 12.9,,2,20,0,0.00,0.00,Dry side only,
+Owned,Inventory,M3x8 screw 12.9,,16,20,0,0.00,0.00,Dry side only,
+Owned,Inventory,M2x4 heat-set insert,,14,30,0,0.00,0.00,Sled,
+Owned,Inventory,M3x4 heat-set insert,,14,30,0,0.00,0.00,Sled and internals,
+Owned,Inventory,M3x6 heat-set insert,,10,30,0,0.00,0.00,Clamp rings and sail,
+Owned,Inventory,M3x8 heat-set insert,,3,30,0,0.00,0.00,Tether saddle,
+Owned,Inventory,M4x6 heat-set insert,,12,22,0,0.00,0.00,Clamp rings,
+Owned,Inventory,Bambu Lab P2S,,1,1,0,0.00,0.00,Printing,
+Owned,Inventory,Soldering iron with insert tips,,1,1,0,0.00,0.00,Wiring and inserts,
+Owned,Inventory,Metric hex keys,,1,1,0,0.00,0.00,Screws,
+Owned,Inventory,Wire cutter and stripper,,1,1,0,0.00,0.00,Wiring,
+Owned,Inventory,Multimeter,,1,1,0,0.00,0.00,Checks before power,
+Owned,Inventory,Digital calipers,,1,1,0,0.00,0.00,Fit checks,
+,,Total to buy,,,,,,1306.84,,

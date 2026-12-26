@@ -1,0 +1,70 @@
+MESH INTERFERENCE REPORT, cad/rc_submarine_assembly.step
+Generated 2026-12-27 07:47 NZDT
+
+Bodies: 550   pairs with touching boxes: 6342   exact mesh boolean: 5960   point test (one mesh not closed): 382   not decided: 0
+Unintended overlaps: 0
+
+INTENDED OVERLAPS
+   13 x O-ring or gland squeeze, seals are drawn at rest, largest 366.33 mm3
+        End cap 7xM10 / Penetrator port_h
+        End cap 7xM10 / Penetrator port_v
+        End cap 7xM10 / Penetrator stbd_h
+        End cap 7xM10 / Penetrator stbd_v
+        End cap 7xM10 / Tether penetrator
+        Flange aft / End cap 7xM10
+        Flange fwd / Dome
+        Tube 3in 240 / Flange aft
+        Tube 3in 240 / Flange fwd
+    4 x rubber pad face on the tube, same surface, only mesh facets overlap, largest 23.82 mm3
+        Tube 3in 240 / Epdm pad lower aft
+        Tube 3in 240 / Epdm pad lower fwd
+        Tube 3in 240 / Epdm pad upper aft
+        Tube 3in 240 / Epdm pad upper fwd
+   30 x screw in a tapped metal boss, largest 7.83 mm3
+        Flange aft / M3x12 A2 screw
+        Flange aft / M3x8 steel screw
+        Flange fwd / M3x12 A2 screw
+        Thruster port horizontal / M3x16 A2 screw
+        Thruster port vertical / M3x16 A2 screw
+        Thruster stbd horizontal / M3x16 A2 screw
+        Thruster stbd vertical / M3x16 A2 screw
+    8 x nut on its thread, largest 68.03 mm3
+        M4x20 A2 screw / M4 lock nut A2
+        Payload port blank / Payload port nut
+        Penetrator port_h / Penetrator nut port_h
+        Penetrator port_v / Penetrator nut port_v
+        Penetrator stbd_h / Penetrator nut stbd_h
+        Penetrator stbd_v / Penetrator nut stbd_v
+        Tether penetrator / Tether penetrator nut
+   32 x wire end in its terminal, pad or gland, largest 20.01 mm3
+        Bus NEG WAGO 221-415 / wire BAT-
+        Bus NEG WAGO 221-415 / wire PH V-
+        Bus NEG WAGO 221-415 / wire PV V-
+        Bus NEG WAGO 221-415 / wire SH V-
+        Bus NEG WAGO 221-415 / wire SV V-
+        Bus POS WAGO 221-415 / wire FUSED+
+        Bus POS WAGO 221-415 / wire PH V+
+        Bus POS WAGO 221-415 / wire PV V+
+        Bus POS WAGO 221-415 / wire SH V+
+        Bus POS WAGO 221-415 / wire SV V+
+        M3x8 steel screw / wire C1+
+        SOS leak board / wire SOS GND
+        SOS leak board / wire SOS SIG ESP
+        SOS leak board / wire SOS SIG PI
+        SOS leak board / wire SOS VCC
+        Tether clamp base / wire TETHER
+        Tether clamp base / wire TETHER OUT
+        Tether clamp cap / wire TETHER
+        Tether clamp cap / wire TETHER OUT
+    2 x tether held in its saddle groove, largest 219.95 mm3
+        Tether clamp base / wire TETHER LOOP
+        Tether clamp cap / wire TETHER LOOP
+    4 x screw forming its own thread in a pilot hole, largest 2.67 mm3
+        Ethernet bridge / M3x4 steel screw
+        W5500 shim / M3x4 steel screw
+
+UNINTENDED OVERLAPS
+  none
+
+NOT DECIDED
+  none

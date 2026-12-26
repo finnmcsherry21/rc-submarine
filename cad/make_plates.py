@@ -3,18 +3,21 @@ import json, os, zipfile, itertools
 import numpy as np, trimesh
 from xml.etree import ElementTree as ET
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-S = os.path.join(ROOT, "print/stl"); BED, EDGE, GAP, H = 256, 6, 5, 1.0
-QTY = dict(side_plate=2, clamp_ring_upper=2, clamp_ring_lower=2)
+S = os.path.join(ROOT, "print/stl"); BED, EDGE, GAP, H = 256, 6, 6, 1.0
+QTY = dict(side_plate=2, clamp_ring_upper=2, clamp_ring_lower=2, prop_guard=8)
 PLATES = {
  "plate1_side_plates_and_keel": ["side_plate", "keel_tray"],
- "plate2_deck_and_sled": ["deck_casing", "sled_deck", "clamp_ring_upper", "tether_clamp_base"],
- "plate3_rings_and_internals": ["clamp_ring_lower", "sail", "battery_cradle", "sled_bulkhead", "ethernet_bridge", "w5500_shim", "camera_mast", "tether_clamp_cap", "fit_coupon"]}
+ "plate2_deck_and_sled": ["deck_casing", "sled_deck", "clamp_ring_upper"],
+ "plate3_rings_and_internals": ["clamp_ring_lower", "sail", "battery_cradle", "sled_bulkhead", "ethernet_bridge", "w5500_shim", "camera_mast", "buck_b_bracket", "fit_coupon"],
+ "plate4_prop_guards_a": ["prop_guard*6"],
+ "plate5_prop_guards_b_and_saddle": ["prop_guard*2", "tether_clamp_base", "tether_clamp_cap"]}
+CNT = lambda s: (s.split("*")[0], int(s.split("*")[1]) if "*" in s else QTY.get(s, 1))
 # print orientation: vessel axes to bed axes
 UPX=[[0,0,-1],[0,1,0],[1,0,0]]; UPY=[[1,0,0],[0,0,-1],[0,1,0]]; FLIP=[[1,0,0],[0,-1,0],[0,0,-1]]; KEEP=[[1,0,0],[0,1,0],[0,0,1]]
-ROT=dict(clamp_ring_upper=UPX,clamp_ring_lower=UPX,side_plate=UPY,deck_casing=FLIP,sail=FLIP,sled_bulkhead=UPX,camera_mast=UPX,ethernet_bridge=FLIP)
+ROT=dict(clamp_ring_upper=UPX,clamp_ring_lower=UPX,side_plate=UPY,deck_casing=FLIP,sail=FLIP,sled_bulkhead=UPX,camera_mast=UPX,ethernet_bridge=FLIP,prop_guard=[[1,0,0],[0,0,1],[0,-1,0]],tether_clamp_cap=FLIP,buck_b_bracket=[[1,0,0],[0,0,1],[0,-1,0]])
 def orient():
     os.makedirs(S,exist_ok=True)
-    for n in sorted({n for v in PLATES.values() for n in v}):
+    for n in sorted({CNT(n)[0] for v in PLATES.values() for n in v}):
         m=trimesh.load(f"{ROOT}/_work/pstl/{n}.stl"); T=np.eye(4); T[:3,:3]=ROT.get(n,KEEP); m.apply_transform(T); m.apply_translation([*(-m.bounds.mean(0)[:2]),-m.bounds[0][2]]); m.merge_vertices()
         assert m.is_watertight and m.volume>0,n; m.export(f"{S}/{n}.stl")
         c=m.triangles_center[:,2]; nz=m.face_normals[:,2]; bad=(nz<-np.cos(np.radians(44)))&(c>.3); print(f"{n:18s} {np.round(m.extents,1)} bed area {m.area_faces[(nz<-.99)&(c<.05)].sum()/100:.1f} cm2, down-facing over 45 deg {m.area_faces[bad].sum()/100:.2f} cm2")
@@ -37,7 +40,7 @@ def pack(names):
     occ = np.zeros((BED+1, BED+1)); out = []
     lim = int(EDGE)
     border = np.ones_like(occ); border[lim:BED+1-lim, lim:BED+1-lim] = 0
-    items = [(n if i == 0 else f"{n}_{i+1}", trimesh.load(f"{S}/{n}.stl")) for n in names for i in range(QTY.get(n, 1))]
+    items = [(n if i == 0 else f"{n}_{i+1}", trimesh.load(f"{S}/{n}.stl")) for n, q in map(CNT, names) for i in range(q)]
     for _, m in items: m.merge_vertices()
     items.sort(key=lambda i: -np.prod(i[1].extents[:2]))
     for n, m in items:
@@ -91,7 +94,7 @@ def verify(path):
         assert v[:, :2].min() >= 5 and v[:, :2].max() <= BED-5 and abs(v[:, 2].min()) < 1e-3 and v[:, 2].max() < 256
         P.append((o.get("name"), mask(m, 0)[2]))
     gap = min(a[1].distance(b[1]) for a, b in itertools.combinations(P, 2))
-    assert gap >= 4, gap
+    assert gap >= 6, gap
     print(f"OK {os.path.basename(path)}: {len(P)} parts, min part gap {gap:.1f} mm, all on Z=0, edge margin >= 5 mm")
 
 orient(); os.makedirs(ROOT+"/_work/plates", exist_ok=True)
@@ -108,5 +111,5 @@ import subprocess, re
 def slc(src, out):
     subprocess.run(["prusa-slicer","--export-gcode","--load",f"{ROOT}/print/slice_check.ini","-o",out,src],check=True,capture_output=True); s=open(out).read(); assert "support_material = 0" in s
     return float(re.search(r"total filament used \[g\] = ([\d.]+)", s)[1]), re.search(r"printing time \(normal mode\) = (.*)", s)[1]
-r={k:slc(f"{ROOT}/print/{k}.3mf",f"{ROOT}/_work/plates/{k}.gcode") for k in PLATES}; g={n:slc(f"{S}/{n}.stl",f"{ROOT}/_work/plates/{n}.gcode")[0] for n in ROT|dict.fromkeys(n for v in PLATES.values() for n in v)}
+r={k:slc(f"{ROOT}/print/{k}.3mf",f"{ROOT}/_work/plates/{k}.gcode") for k in PLATES}; g={n:slc(f"{S}/{n}.stl",f"{ROOT}/_work/plates/{n}.gcode")[0] for n in ROT|dict.fromkeys(CNT(n)[0] for v in PLATES.values() for n in v)}
 json.dump(r,open(ROOT+"/analysis/slice.json","w"),indent=1); json.dump(g,open(ROOT+"/analysis/print_mass.json","w"),indent=1); print(r); print(g)

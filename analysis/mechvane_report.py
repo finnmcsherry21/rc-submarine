@@ -7,7 +7,7 @@ for n,x in D.items():
         if not isinstance(v,dict): continue
         for f in v.get('findings',[]):
             c[(r,f['status'])]+=1; T[(r,f['status'])]+=1; seen.append((n,r,f['status'],f.get('value'),f.get('threshold'),f['message']))
-    L.append('  %-18s %s'%(n,', '.join('%s %s x%d'%(r,s,k) for (r,s),k in sorted(c.items())) or 'no findings'))
+    L.append('  %-18s %s'%(n,', '.join('%s %s x%d'%(r,s,k) for (r,s),k in sorted(c.items())) or 'no findings')+('; NOT RUN (over the plugin compute limit): '+', '.join(x['not_run']) if isinstance(x,dict) and x.get('not_run') else ''))
 json.dump(seen,open(H+'/../_work/mv_find.json','w')); open(H+'/mechvane.txt','w').write('\n'.join(L)+'\n'); print('\n'.join(L)); print(T)
 import re
 g=collections.defaultdict(list)

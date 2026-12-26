@@ -1,39 +1,45 @@
 # RC submarine
 
-A small tethered RC submarine with a 3 in acrylic pressure hull, four brushless thrusters and a slim Ethernet tether. The frame and internals are printed in PLA on a Bambu Lab P2S, on three plates.
+A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded thrusters, and two separate control links in one tether. The frame and internals are printed in PLA on a Bambu Lab P2S.
 
 ![RC submarine](renders/assembly_iso.png)
 
 | | |
 |---|---|
-| Size | 321 x 278 x 222 mm overall, tether tail not included |
-| Mass | 2.92 kg |
+| Size | 321 x 292 x 187 mm, cables and tether tail not included |
+| Mass | 3.10 kg |
+| Buoyancy | floats up by 195 g in fresh water and 277 g in salt water; 14 g and 92 g if water fills the prints |
+| Trim | 1.0° nose up, centre of buoyancy 11.9 mm above the centre of gravity |
 | Hull | Blue Robotics 3 in cast acrylic tube, 240 mm, with dome and 7-hole aluminum end cap |
-| Depth | 150 m, limited by the acrylic tube (supplier rating, not tested) |
-| Propulsion | 4 x APISQUEEN U2 mini thrusters, 2 horizontal and 2 vertical, one Basic ESC each |
-| Power | 6 x 18650 in a 3S2P pack, fused, LM2596 buck to 5 V |
+| Depth | 150 m tube rating from the supplier. The finished sub is untested; start in a pool |
+| Propulsion | 4 x APISQUEEN U2 mini, 2 horizontal and 2 vertical, one Basic ESC and two prop guards each |
+| Power | 6 x 18650 in 3S2P; three fused feeds; a separate LM2596 supply for each computer |
 | Computers | Raspberry Pi Zero 2 W with Camera Module 3 Wide and W5500 Ethernet; ESP32 DevKit V1 for thrusters, IMU and leak |
-| Comms | Fathom Slim Ethernet tether, 4.0 mm, 26 AWG 4 pairs; spare M10 port for a later link |
-| Buoyancy | floats up by about 259 g in fresh water and 339 g in salt water as designed |
-| Print | 3 plates, 497 g PLA, about 17 h 28 min (estimate), no supports |
-| Parts to buy | $1,059.15 plus a few unpriced small items |
+| Comms | 7.6 mm four pair tether: 100 Mbit Ethernet on two pairs, backup serial link on the other two |
+| Print | 5 plates, 618 g PLA, about 21 h 59 min (estimate), no supports |
+| Wiring | 68 wires inside the hull, 4 cables outside |
+| Parts to buy | $1,306.84 before shipping and tax; 26 lines already owned |
 
-**Status:** designed and checked in software. It has not been printed, sealed or run. Print the fit coupon first. The vehicle is positively buoyant as designed; see the hydrostatics notes.
+**Status:** designed and checked in software. It has not been printed, sealed or run. There is no firmware in this repository; the pin map and the failsafes it must have are in the docs.
+
+## Start here
+
+1. [Assembly guide (PDF)](docs/ASSEMBLY_GUIDE.pdf): printing, inserts, wiring, sealing, vacuum test and trim, in pictures
+2. [Bill of materials](BOM.md), also as [bom.csv](bom.csv)
+3. [Top 5 failure points and what was changed](docs/FAILURE_MODES_AND_REDUNDANCY.md)
 
 ## Files
 
 | What | Where |
 |---|---|
 | Native assembly (SolidCraft) | [cad/rc_submarine_assembly.sc](cad/rc_submarine_assembly.sc), [harness](cad/harness.sc) |
-| STEP assembly (zipped, 148 MB unpacked) | [cad/rc_submarine_assembly.step.zip](cad/rc_submarine_assembly.step.zip) |
-| Printed parts | [cad/parts](cad/parts) |
-| Print plates (3MF) and STLs | [print](print), [print/stl](print/stl) |
-| Bill of materials | [BOM.md](BOM.md), [bom.csv](bom.csv) |
-| Communications trade study | [docs/COMMS_TRADE_STUDY.md](docs/COMMS_TRADE_STUDY.md) |
-| Hydrostatics and structures | [docs/HYDROSTATICS_AND_STRUCTURES.md](docs/HYDROSTATICS_AND_STRUCTURES.md) |
+| STEP assembly (zipped, 175 MB unpacked) | [cad/rc_submarine_assembly.step.zip](cad/rc_submarine_assembly.step.zip) |
+| Printed parts | [cad/parts](cad/parts), STL in [print/stl](print/stl) |
+| Print plates (3MF) | [print](print) |
+| Communications | [docs/COMMS_TRADE_STUDY.md](docs/COMMS_TRADE_STUDY.md) |
+| Buoyancy, trim and print checks | [docs/HYDROSTATICS_AND_STRUCTURES.md](docs/HYDROSTATICS_AND_STRUCTURES.md) |
 | Wiring and interference | [docs/WIRING_AND_INTERFERENCE.md](docs/WIRING_AND_INTERFERENCE.md) |
-| Analysis results | [analysis](analysis) |
-| Renders | [renders](renders) |
+| Raw results | [analysis](analysis) |
 
 ## Views
 
@@ -47,17 +53,22 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four brushless 
 
 ## Print
 
-PLA, 0.4 mm nozzle, 0.20 mm layers, 4 walls, 25 % gyroid, no supports. The 3MF files hold the parts and their positions, not these settings. Times and masses are from a PrusaSlicer check with a profile that imitates the P2S.
+PLA, 0.4 mm nozzle, 0.20 mm layers, 4 walls, 25 % gyroid, no supports. The 3MF files hold the parts and their positions, not these settings. Turn on "Bridge counterbore holes" in Bambu Studio, or clear those holes with a 3.4 mm drill. Print plate 3 first: it has the fit coupon.
 
-| Plate | Parts | PLA | Time |
-|---|---|---|---|
-| [1: side plates and keel](print/plate1_side_plates_and_keel.3mf) | 2 side plates, keel tray | 205 g | 7 h 14 min |
-| [2: deck and sled](print/plate2_deck_and_sled.3mf) | deck casing, sled deck, 2 upper clamp rings, tether clamp base | 145 g | 4 h 39 min |
-| [3: rings and internals](print/plate3_rings_and_internals.3mf) | battery cradle, 2 lower clamp rings, sled bulkhead, Ethernet bridge, fit coupon, sail, tether clamp cap, W5500 shim, camera mast | 147 g | 5 h 35 min |
+| Plate | PLA | Time |
+|---|---|---|
+| [Plate 1 side plates and keel](print/plate1_side_plates_and_keel.3mf) | 216 g | 7 h 35 min |
+| [Plate 2 deck and sled](print/plate2_deck_and_sled.3mf) | 137 g | 4 h 27 min |
+| [Plate 3 rings and internals](print/plate3_rings_and_internals.3mf) | 149 g | 5 h 41 min |
+| [Plate 4 prop guards a](print/plate4_prop_guards_a.3mf) | 58 g | 2 h 07 min |
+| [Plate 5 prop guards b and saddle](print/plate5_prop_guards_b_and_saddle.3mf) | 58 g | 2 h 08 min |
+| **Total** | **618 g** | **21 h 59 min** |
+
+Times and masses come from PrusaSlicer with a profile that imitates the P2S.
 
 ![Print plates](renders/plate_layout.png)
 
-The foam deck and foam saddle are cut from XPS foam, and the four clamp pads from 1 mm EPDM sheet. They are not printed.
+The foam deck and saddle are cut from XPS foam and the four clamp pads from 1 mm silicone sheet.
 
 ## Coordinates
 
@@ -66,8 +77,11 @@ X forward, Y port, Z up, origin on the tube axis at mid length, millimetres.
 ## Rebuild
 
 ```bash
-bash cad/build_all.sh          # parts, harness, assembly, hydrostatics, interference
-python cad/make_plates.py     # print plates
+bash cad/build_all.sh          # parts, harness, assembly, buoyancy, interference
+python cad/make_plates.py      # print plates
+python analysis/make_bom.py    # BOM.md and bom.csv
+python docs/build_docs.py      # this README and the docs
+python docs/build_guide.py     # assembly guide
 ```
 
 The rebuild needs the SolidCraft CLI in `_tools/` and CableCauldron 0.35.0 in `_plugins/installed/`. Neither is in git.
