@@ -1,0 +1,7 @@
+# raw STEP is 148 MB; the zip is committed instead
+cad/rc_submarine_assembly.step
+_work/
+_tools/
+_plugins/
+*.bak
+__pycache__/

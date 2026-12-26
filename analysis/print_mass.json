@@ -1,0 +1,17 @@
+{
+ "clamp_ring_upper": 20.55,
+ "clamp_ring_lower": 23.15,
+ "side_plate": 68.67,
+ "deck_casing": 62.59,
+ "sail": 19.22,
+ "sled_bulkhead": 8.61,
+ "camera_mast": 5.51,
+ "ethernet_bridge": 10.64,
+ "keel_tray": 68.06,
+ "sled_deck": 31.71,
+ "tether_clamp_base": 9.13,
+ "battery_cradle": 28.02,
+ "w5500_shim": 1.39,
+ "tether_clamp_cap": 8.41,
+ "fit_coupon": 19.15
+}
