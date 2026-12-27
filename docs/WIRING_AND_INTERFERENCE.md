@@ -10,7 +10,7 @@ The harness is a native CableCauldron design in [cad/harness.sc](../cad/harness.
 - F1 feeds the positive lever bus and the four ESCs.
 - F2 goes through Schottky diode D1 to buck A, which powers only the Pi. F3 goes through D2 to buck B, which powers only the ESP32.
 - C1 and C2, 1000 µF each, sit at the two buck inputs behind the diodes.
-- Four thrusters at full power can draw more than 15 A, so the firmware must limit total throttle.
+- Four thrusters at full power can draw more than 15 A, so the firmware must limit total throttle. [firmware/sub_limits.h](../firmware/sub_limits.h) does this with an estimate, not a current sensor.
 - The battery protection board and the charge lead are not in the CAD. There is about 5 mm at the front end of the pack for the board; check it before welding.
 
 ## Pin map for the firmware
@@ -118,7 +118,7 @@ The horizontal thruster cables have the tightest outside bend. Form them by hand
 
 ## Interference
 
-Checked on the tessellated bodies of the final STEP file with [analysis/mesh_interference.py](../analysis/mesh_interference.py): 550 bodies, 6342 pairs with touching boxes. 5960 pairs got an exact mesh boolean. In the other 382, one bought part has a small gap in its mesh, so points on it were tested against the other body, with a 0.15 mm limit.
+Checked on the tessellated bodies of the final STEP file with [analysis/mesh_interference.py](../analysis/mesh_interference.py): 551 bodies, 6343 pairs with touching boxes. 5961 pairs got an exact mesh boolean. In the other 382, one bought part has a small gap in its mesh, so points on it were tested against the other body, with a 0.15 mm limit.
 
 **Unintended overlaps: 0. Undecided pairs: 0.** Full list: [analysis/mesh_interference_report.txt](../analysis/mesh_interference_report.txt).
 

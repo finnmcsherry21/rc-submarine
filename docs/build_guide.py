@@ -176,10 +176,10 @@ for i, (n, q_) in enumerate(G):
     Art([(n, O)], (x+4, y+22, 94, 78), b.mean(0), (.6, -1, 1.0), max(np.hypot(e[0], e[1])*.80, e[2]*1.6, 20), px=3.2, raw=True)
     T(x+51, y+10, NM.get(n, n.replace("_", " ")), 8, True, "c"); T(x+8, y+101, f"{q_}×", 12, True)
 T(40, 214, "Cut by hand", 14, True)
-for i, (n, t, s) in enumerate((("Foam deck", "foam deck", "1 in XPS"), ("Foam saddle", "foam saddle", "2 layers of 1 in XPS, glued"), ("Epdm pad upper fwd", "4 clamp pads", "1 mm silicone, 18 mm wide"))):
-    x = 40+i*178; box(x, 78, 170, 124, 7, .9); bb = bnd(n); e = bb[1]-bb[0]
-    Art([(n, O)], (x+6, 108, 158, 88), bb.mean(0), (.6, -1, .8), max(np.hypot(e[0], e[1])*.66, e[2]*1.9)); T(x+85, 95, t, 9, True, "c"); T(x+85, 84, s, 7.8, a="c")
-T(40, 54, "Foam sizes: open cad/parts/foam_deck.sc and foam_saddle.sc, or measure them in the STEP file.", 9)
+for i, (n, t, s) in enumerate((("Foam deck", "foam deck", "1 in XPS"), ("Foam saddle", "foam saddle", "2 layers of 1 in XPS"), ("Foam keel", "foam keel", "66 × 52 × 14 mm XPS"), ("Epdm pad upper fwd", "4 clamp pads", "1 mm silicone, 18 mm wide"))):
+    x = 40+i*134; box(x, 78, 129, 124, 7, .9); bb = bnd(n); e = bb[1]-bb[0]
+    Art([(n, O)], (x+5, 108, 119, 88), bb.mean(0), (.6, -1, .8), max(np.hypot(e[0], e[1])*.66, e[2]*1.9)); T(x+64, 95, t, 9, True, "c"); T(x+64, 84, s, 7.8, a="c")
+T(40, 54, "Foam sizes: open cad/parts/foam_deck.sc, foam_saddle.sc and foam_keel.sc, or measure them in the STEP file.", 9)
 end()
 
 # ================================================================ hardware
@@ -389,7 +389,7 @@ rows = [("1", "All fuses out. Beep-test + to − on the buses and both bucks.", 
 y = PH-150
 for n, a, b in rows:
     box(40, y-34, 532, 50, 8, 1.1); T(62, y-15, n, 20, True, "c"); T(88, y-11, a, 9.8); c.setLineWidth(1.6); c.rect(430, y-17, 14, 14); T(450, y-13, b, 8.2, True); y -= 58
-warn(96, ["Steps 6 and 7 need your firmware running on the ESP32 and the Pi.", "Something hot, or a fuse blows? Pull all fuses and go back to the wire list."], 58)
+warn(96, ["Steps 6 and 7 need your firmware running on the ESP32 and the Pi.", "Something hot, or a fuse blows? Pull all fuses and go back to the wire list.", "Closed hull in air: 10 minutes at most, thrusters off, never in the sun."], 76)
 end()
 
 # ================================================================ 10 penetrators
@@ -475,10 +475,10 @@ para(48, 118, ["Push one guard over each end of the duct. Turn it so the gap in 
 end()
 
 # ================================================================ 17 keel
-step(17, "Keel and ballast"); m20 = scr('M4x20'); nut = scr('M4 nut'); kl = scr('M3x12', lambda p: p[2] < -55); hw([("M3x12", 4), ("M4x20", 2), ("M4 lock nut", 2)]); BL = ["Ballast 200g 1", "Ballast 200g 2"]
-A = Art([(n, O) for n in ["Clamp ring lower fwd", "Clamp ring lower aft", "Tube 3in 240"]]+[("Keel tray", (0, 0, -84), 1)]+[(n, (0, 0, -44), 1) for n in BL]+[(n, (0, 0, -22)) for n in nut]+[(n, (0, 0, -118)) for n in m20+kl], (40, 150, 532, 485), (0, 0, -80), (.55, -1, .4), 275)
-labels(A, [("keel tray", (90, -30, -148)), ("2× 200 g ballast", C(BL[0], (0, -18, -44))), ("2× M4 lock nut", C(nut[0], (0, 0, -22))), ("2× M4x20", C(m20[1], (0, 0, -118))), ("4× M3x12", C(kl[1], (0, 0, -118)))])
-para(48, 118, [f"Bolt each weight through a floor slot, centred at {HY['ballast_x'][0]:.0f} mm and {HY['ballast_x'][1]:.0f} mm in front of the tube middle.", "Lock nuts on top. The bolts can slide in the slots for trim, but the weights cannot fall out or shift.", "Then bolt the tray under the two lower rings."], 9.8, 17)
+step(17, "Keel and ballast"); m20 = scr('M4x20'); nut = scr('M4 nut'); kl = scr('M3x12', lambda p: p[2] < -55); hw([("M3x12", 4), ("M4x20", 2), ("M4 lock nut", 2), ("zip tie", 2)]); BL = ["Ballast 200g 1", "Ballast 200g 2"]
+A = Art([(n, O) for n in ["Clamp ring lower fwd", "Clamp ring lower aft", "Tube 3in 240"]]+[("Keel tray", (0, 0, -84), 1)]+[(n, (0, 0, -44), 1) for n in BL]+[("Foam keel", (0, 0, -36), 1)]+[(n, (0, 0, -22)) for n in nut]+[(n, (0, 0, -118)) for n in m20+kl], (40, 150, 532, 485), (0, 0, -80), (.55, -1, .4), 275)
+labels(A, [("keel tray", (90, -30, -148)), ("foam keel", C("Foam keel", (-20, -22, -36))), ("2× 200 g ballast", C(BL[0], (0, -18, -44))), ("2× M4 lock nut", C(nut[0], (0, 0, -22))), ("2× M4x20", C(m20[1], (0, 0, -118))), ("4× M3x12", C(kl[1], (0, 0, -118)))])
+para(48, 118, [f"Bolt each weight through a floor slot, centred at {HY['ballast_x'][0]:.0f} mm and {HY['ballast_x'][1]:.0f} mm in front of the tube middle.", "Lock nuts on top. The bolts can slide in the slots for trim, but the weights cannot fall out or shift.", "Lay the foam keel behind the weights. Hold it with 2 zip ties through the tray slots.", "Then bolt the tray under the two lower rings."], 9.8, 17)
 end()
 
 # ================================================================ 18 deck
@@ -486,7 +486,7 @@ FR_ = HULL+RS+SP+THR+GRD+m16+m14+["Keel tray"]+BL+m20+nut+kl; dk = scr('M3x12', 
 step(18, "Foam, casing and sail"); hw([("M3x12", 6)])
 A = Art([(n, O) for n in FR_]+[("Foam saddle", (0, 0, 40), 1), ("Foam deck", (0, 0, 74), 1), ("Deck casing", (0, 0, 128), 1), ("Sail", (0, 0, 168), 1)]+[(n, (0, 0, 176)) for n in dk]+[(n, (0, 0, 104)) for n in sl], (40, 150, 532, 485), (0, 0, 78), ISO, 400)
 labels(A, [("foam saddle", (40, -44, 74)), ("foam deck", (46, -20, 132)), ("casing", (60, -34, 196)), ("sail", C("Sail", (0, 0, 168))), ("4× M3x12", C(dk[1], (0, 0, 176))), ("2× M3x12, from below", C(sl[0], (0, 0, 104)))])
-para(48, 118, ["Screw the sail to the casing from below first. Then lay the foam in and bolt the casing to the upper rings.", "Both foam blocks stop 48.5 mm in front of the tube middle. The empty nose keeps the sub level.", "Keep the flood holes open so the casing fills and drains."], 9.8, 17)
+para(48, 118, ["Screw the sail to the casing from below first. Then lay the foam in and bolt the casing to the upper rings.", "Both foam blocks stop 62 mm in front of the tube middle. The empty nose keeps the sub level.", "Keep the flood holes open so the casing fills and drains."], 9.8, 17)
 end()
 
 # ================================================================ 19 saddle
@@ -526,7 +526,7 @@ end()
 
 # ================================================================ before every dive
 T(40, PH-70, "Before every dive", 24, True)
-L = ["O-rings clean, greased, no hair or grit", "Pack charged, 12.0 V or more", "Desiccant fresh", "F1, F2, F3 pushed home", "Vacuum test passed: 10 inHg, 15 minutes", "Leak alarm tested on both channels", "Ethernet link up, backup link answers", "Both links unplugged for 2 seconds: thrusters stop", "Saddle cap tight, tether slack to the end cap", "8 guards on, no cable near a prop", "All outside screws and both ballast nuts tight", "Someone holds the tether"]
+L = ["O-rings clean, greased, no hair or grit", "Pack charged, 12.0 V or more", "Desiccant fresh", "F1, F2, F3 pushed home", "Vacuum test passed: 10 inHg, 15 minutes", "Leak alarm tested on both channels", "Ethernet link up, backup link answers", "Both links unplugged for 2 seconds: thrusters stop", "Saddle cap tight, tether slack to the end cap", "8 guards on, no cable near a prop", "All outside screws and both ballast nuts tight", "Someone holds the tether and keeps it slack", "Tape on the tether at 4 m: never deeper, the foam crushes"]
 for i, s in enumerate(L):
     y = PH-122-i*36; c.setLineWidth(1.8); c.setStrokeGray(0); c.rect(48, y-3, 17, 17); T(82, y, s, 12.5)
 warn(150, ["Leak alarm in the water: stop the thrusters, let it float up, pull it in by the tether.", "Power off, open it dome up, and do not charge the pack."], 58)

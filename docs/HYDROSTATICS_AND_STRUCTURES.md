@@ -9,35 +9,35 @@ Numbers come from [analysis/hydrostatics.json](../analysis/hydrostatics.json), w
 | Pressure hull | 847.9 | 1795.9 |
 | Thrusters | 606.0 | 357.5 |
 | Printed, wet | 513.7 | 595.1 |
-| Foam | 11.2 | 374.5 |
-| Printed, dry | 97.1 | 95.4 (inside the hull, not counted) |
+| Foam | 13.8 | 459.0 |
+| Printed, dry | 96.6 | 95.4 (inside the hull, not counted) |
 | Electronics | 178.2 | 0.0 |
 | Battery | 301.0 | 0.0 |
 | Ballast | 400.0 | 50.0 |
 | Fasteners | 102.1 | 10.6 |
 | Wiring | 43.0 | 16.5 |
-| **Total** | **3100.3** | **3295.4** |
+| **Total** | **3102.3** | **3380.0** |
 
 - Centre of gravity: (-7.2, 0.2, -6.2) mm
-- Centre of buoyancy: (-7.0, 0.1, 5.8) mm
+- Centre of buoyancy: (-7.1, 0.1, 5.3) mm
 - Ballast: 2 x 200 g, bolted at X = 63.5 mm and 5 mm
 
 ## Buoyancy
 
 | Water | Printed parts | Buoyancy (g) | Net lift (g) | CB above CG (mm) | Trim | Righting moment |
 |---|---|---|---|---|---|---|
-| Fresh, 1.000 | dry inside | 3295.4 | **+195.1** | 11.9 | 1.0° nose up | 6.33 N·mm/° |
-| Fresh, 1.000 | filled with water | 3114.6 | **+14.3** | 12.5 | 2.1° nose up | 6.64 N·mm/° |
-| Salt, 1.025 | dry inside | 3377.8 | **+277.5** | 11.9 | 1.0° nose up | 6.33 N·mm/° |
-| Salt, 1.025 | filled with water | 3192.5 | **+92.2** | 12.5 | 2.1° nose up | 6.64 N·mm/° |
+| Fresh, 1.000 | dry inside | 3380.0 | **+277.6** | 11.5 | 0.8° nose up | 6.11 N·mm/° |
+| Fresh, 1.000 | filled with water | 3199.2 | **+96.8** | 12.0 | 1.9° nose up | 6.39 N·mm/° |
+| Salt, 1.025 | dry inside | 3464.5 | **+362.1** | 11.5 | 0.8° nose up | 6.11 N·mm/° |
+| Salt, 1.025 | filled with water | 3279.1 | **+176.8** | 12.0 | 1.9° nose up | 6.39 N·mm/° |
 
 The sub floats up in every case. That is on purpose: if the battery, the computers or both links fail, it comes back to the surface.
 
-Water can fill the infill of the outside prints (180.8 cm³). In fresh water that leaves only 14 g of lift, so check buoyancy again after the first long dive. If it gets too low, add foam under the casing.
+Water can fill the infill of the outside prints (180.8 cm³). In fresh water that leaves only 97 g of lift, so check buoyancy again after the first long dive. If it gets too low, add foam under the casing.
 
-- **Trim.** Both foam blocks stop 48.5 mm ahead of mid length. That lines the lift up with the weight, and the result is 1.0° nose up.
+- **Trim.** Both top foam blocks stop 62 mm ahead of mid length. That lines the lift up with the weight, and the result is 0.8° nose up.
 - **Fine trim.** The ballast bolts slide in the keel slots. Moving one weight 10 mm changes the angle by about 3°.
-- **Do not add weight on a dry float test.** With the prints full of water only 14 g is left in fresh water, and that is within the error of these estimates. Soak the sub for 30 minutes first, weigh the lift, and keep at least 50 g. Add foam if it is lower.
+- **Do not add weight on a dry float test.** With the prints full of water only 97 g is left in fresh water, and that is within the error of these estimates. Soak the sub for 30 minutes first, weigh the lift, and keep at least 50 g. Add foam if it is lower.
 
 ## Depth rating
 
@@ -48,7 +48,7 @@ Water can fill the infill of the outside prints (180.8 cm³). In fresh water tha
 | 3 in aluminum end cap (BR-100949-007) | 1000 m |
 | M10 vent and plug (BR-100783) | 1000 m |
 
-The tube sets the limit from supplier data: **150 m**. It is not a tested depth for this build. The printed parts carry no water pressure.
+These are supplier figures for the hull. **This build is limited to 4 m**, because the 15 psi XPS foam that keeps it afloat can crush at about 10.6 m. See the [engineering analysis](ENGINEERING_ANALYSIS.md). The printed parts carry no water pressure.
 
 ## Printed part checks (Mechvane 0.2.0)
 

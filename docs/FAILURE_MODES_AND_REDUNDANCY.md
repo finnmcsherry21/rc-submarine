@@ -1,6 +1,6 @@
 # Top 5 failure points
 
-These are the five things most likely to lose or flood this sub, and what was changed so that one fault does not end the dive. The changes are in the CAD, the wiring and the BOM. **Items marked firmware still have to be written, and nothing has been tested in water.**
+These are the five things most likely to lose or flood this sub, and what was changed so that one fault does not end the dive. The changes are in the CAD, the wiring and the BOM. **Items marked firmware are in [firmware/sub_limits.h](../firmware/sub_limits.h) as tested functions, but the control program that calls them still has to be written. Nothing has been tested in water.**
 
 | # | Failure | Before | Now | What is left |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ These are the five things most likely to lose or flood this sub, and what was ch
 
 **Firmware.** No message on either link for 2 seconds: thrusters to neutral.
 
-**What is left.** Both links are in one cable. If it is cut, the sub should float up: 195 g of lift in fresh water, but only 14 g if the outside prints fill with water. Confirm at least 50 g after a 30 minute soak, and add foam if it is less.
+**What is left.** Both links are in one cable. If it is cut, the sub should float up: 278 g of lift in fresh water, but only 97 g if the outside prints fill with water. Confirm at least 50 g after a 30 minute soak, and add foam if it is less.
 
 **Check.** Pull the tether with about 5 kg by hand: the loop must stay slack. Unplug the network cable: the ESP32 must still answer.
 
@@ -42,7 +42,7 @@ These are the five things most likely to lose or flood this sub, and what was ch
 
 **Firmware.** Either channel wet: warn the pilot, stop the horizontal thrusters, let it rise.
 
-**What is left.** The spare lift is 195 g in fresh water, so about 195 ml of water inside is enough to sink it, or 14 ml if the prints are full of water. Surface at the first alarm.
+**What is left.** The spare lift is 278 g in fresh water, so about 278 ml of water inside is enough to sink it, or 97 ml if the prints are full of water. Surface at the first alarm.
 
 ## 3. Voltage dip resets the computers
 
@@ -79,7 +79,7 @@ These are the five things most likely to lose or flood this sub, and what was ch
 
 **Changed**
 - Each 200 g weight is bolted through the keel floor with a stainless M4x20 and a nylon lock nut. The bolts slide in slots for trim and then lock.
-- Foam ends 48.5 mm ahead of mid length, so the lift lines up with the weight. Calculated trim is 1.0° nose up.
+- Top foam ends 62 mm ahead of mid length, and a foam block fills the empty rear of the keel tray, so the lift lines up with the weight. Calculated trim is 0.8° nose up.
 - Ethernet bridge: plate 3 mm, legs 3.7 mm (were 2.4), with 45° webs. ESP32 posts 5.4 mm and Pi posts 6.0 mm.
 - Two bulkhead screws hit the Pi and ESP32 posts. They were moved and given head clearance.
 - Clearance holes are 3.4 mm for M3 and 4.5 mm for M4. The fit coupon on plate 3 checks insert, screw and tether fits first.

@@ -130,7 +130,7 @@ if 'exploded' in which:
         ('Dome and forward flange', wp(lambda it: it['top'].startswith('Dome:')), (ox+im.width+18, oy+430), 'lm'),
         ('3 in acrylic tube', wp(lambda it: it['top'].startswith('Tube')), (ox+im.width+18, oy+560), 'lm'),
         ('Electronics sled and harness', wp(lambda it: it['top'].startswith('Sled deck')), (ox+im.width+18, oy+700), 'lm'),
-        ('Keel tray and ballast', wp(lambda it: it['top'].startswith('Keel tray')), (ox+im.width+18, oy+860), 'lm'),
+        ('Keel tray, foam and ballast', wp(lambda it: it['top'].startswith('Keel tray')), (ox+im.width+18, oy+860), 'lm'),
         ('Clamp rings', wp(lambda it: it['top'].startswith('Clamp ring upper fwd:2')), (28, oy+120), 'lm'),
         ('Aft flange and end cap', wp(lambda it: it['top'].startswith('End cap')), (28, oy+300), 'lm'),
         ('Prop guard', wp(lambda it: it['top'] == 'Guard A port horizontal:5'), (28, oy+500), 'lm'),

@@ -100,7 +100,7 @@ def deck_casing():
     for x in (-30, 15, 70): p.hole(5, 10, (x, 11, 70))
     return p
 
-SADDLE_FRONT = 48.5             # both foam blocks stop here: trims pitch to level, see analysis/hydrostatics.py
+SADDLE_FRONT = 62.0             # both foam blocks stop here: trims pitch to level, see analysis/hydrostatics.py
 def foam_deck():
     p = Part('FOAM_DECK', '#7fc4e8', 'XPS, cut and sanded'); p.kind = 'cut'
     g = 2.6+0.8; p.loft([((0, 0, 52.2), rect(118-g-0.2, 44-g-0.2)), ((0, 0, 75.6), rect(92-g+2.4, 18-g+2.4))])
@@ -114,6 +114,10 @@ def foam_saddle():
     p = Part('FOAM_SADDLE', '#7fc4e8', 'XPS, sits on the tube between the rings'); p.kind = 'cut'
     p.box((-92.5, -44, 14), (SADDLE_FRONT, 44, 51.8)); p.cyl(2*(R_TUBE+0.8), 200, (-100, 0, 0), 'X', 'cut')
     return p
+
+def foam_keel():
+    p = Part('FOAM_KEEL', '#7fc4e8', 'XPS, 14 mm thick, in the keel tray behind the ballast. Two zip ties through the tray slots'); p.kind = 'cut'
+    p.box((-92, -26, -66.8), (-26, 26, -52.8)); return p
 
 def teardrop(x0, x1, w, n=26, off=0.0):
     L = x1-x0; up = []
@@ -310,5 +314,5 @@ def cap(n, y):
 
 def tail(): return [prop_guard(), buck_b_bracket(), sos_board(), cap(1, 6), cap(2, -4.3)]
 def all_parts():
-    return [ring(True), ring(False), ring_pad(True), ring_pad(False), side_plate(), deck_casing(), foam_deck(), foam_saddle(), sail(),
+    return [ring(True), ring(False), ring_pad(True), ring_pad(False), side_plate(), deck_casing(), foam_deck(), foam_saddle(), foam_keel(), sail(),
             tether_clamp(False), tether_clamp(True), keel_tray(), sled_deck(),  bulkhead(), cradle(), eth_bridge(), w5500_shim(), camera_mast(), coupon()]+tail()

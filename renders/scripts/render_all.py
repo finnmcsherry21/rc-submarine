@@ -100,7 +100,7 @@ def explode_offset(it):
     elif t.startswith('Side plate'): d = [0, -175, -20]
     elif t.startswith(('Deck casing', 'Foam deck', 'Sail', 'Tether clamp')): d = [0, 0, 80]
     elif t.startswith('Foam saddle'): d = [0, 0, 45]
-    elif t.startswith(('Keel tray', 'Ballast')): d = [0, 0, -75]
+    elif t.startswith(('Keel tray', 'Ballast', 'Foam keel')): d = [0, 0, -75]
     elif t.startswith('Clamp ring') or t.startswith('Epdm'):
         d = [55 if ('fwd:1' in t) else -55, 0, 0]
     elif t.startswith('Thruster'):

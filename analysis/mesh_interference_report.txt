@@ -1,7 +1,7 @@
 MESH INTERFERENCE REPORT, cad/rc_submarine_assembly.step
-Generated 2026-12-27 07:47 NZDT
+Generated 2026-12-27 15:32 NZDT
 
-Bodies: 550   pairs with touching boxes: 6342   exact mesh boolean: 5960   point test (one mesh not closed): 382   not decided: 0
+Bodies: 551   pairs with touching boxes: 6343   exact mesh boolean: 5961   point test (one mesh not closed): 382   not decided: 0
 Unintended overlaps: 0
 
 INTENDED OVERLAPS

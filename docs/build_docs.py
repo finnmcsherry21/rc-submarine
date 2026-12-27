@@ -23,7 +23,7 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 | Buoyancy | floats up by {C[0]['net_g']:.0f} g in fresh water and {C[2]['net_g']:.0f} g in salt water; {C[1]['net_g']:.0f} g and {C[3]['net_g']:.0f} g if water fills the prints |
 | Trim | {trim}, centre of buoyancy {C[0]['bg_mm']:.1f} mm above the centre of gravity |
 | Hull | Blue Robotics 3 in cast acrylic tube, 240 mm, with dome and 7-hole aluminum end cap |
-| Depth | 150 m tube rating from the supplier. The finished sub is untested; start in a pool |
+| Depth | **4 m limit**, set by the foam. The hull itself is far stronger (tube rated 150 m by the supplier). Untested; start in a pool |
 | Propulsion | 4 x APISQUEEN U2 mini, 2 horizontal and 2 vertical, one Basic ESC and two prop guards each |
 | Power | 6 x 18650 in 3S2P; three fused feeds; a separate LM2596 supply for each computer |
 | Computers | Raspberry Pi Zero 2 W with Camera Module 3 Wide and W5500 Ethernet; ESP32 DevKit V1 for thrusters, IMU and leak |
@@ -32,13 +32,14 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 | Wiring | {len(IN)} wires inside the hull, {len(EX)-3} cables outside |
 | Parts to buy | {'$'}{B.tot:,.2f} before shipping and tax; {own} lines already owned |
 
-**Status:** designed and checked in software. It has not been printed, sealed or run. There is no firmware in this repository; the pin map and the failsafes it must have are in the docs.
+**Status:** designed and checked in software. It has not been printed, sealed or run. The only firmware here is [firmware/sub_limits.h](firmware/sub_limits.h), the safety limits, tested on a PC and not on the sub. The control program still has to be written; its pin map is in the docs.
 
 ## Start here
 
 1. [Assembly guide (PDF)](docs/ASSEMBLY_GUIDE.pdf): printing, inserts, wiring, sealing, vacuum test and trim, in pictures
 2. [Bill of materials](BOM.md), also as [bom.csv](bom.csv)
 3. [Top 5 failure points and what was changed](docs/FAILURE_MODES_AND_REDUNDANCY.md)
+4. [Engineering analysis](docs/ENGINEERING_ANALYSIS.md): depth, stability, heat, power, thrust and strength
 
 ## Files
 
@@ -48,6 +49,7 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 | STEP assembly (zipped, 175 MB unpacked) | [cad/rc_submarine_assembly.step.zip](cad/rc_submarine_assembly.step.zip) |
 | Printed parts | [cad/parts](cad/parts), STL in [print/stl](print/stl) |
 | Print plates (3MF) | [print](print) |
+| Safety limits for the ESP32 | [firmware/sub_limits.h](firmware/sub_limits.h), test in [firmware/test_limits.cpp](firmware/test_limits.cpp) |
 | Communications | [docs/COMMS_TRADE_STUDY.md](docs/COMMS_TRADE_STUDY.md) |
 | Buoyancy, trim and print checks | [docs/HYDROSTATICS_AND_STRUCTURES.md](docs/HYDROSTATICS_AND_STRUCTURES.md) |
 | Wiring and interference | [docs/WIRING_AND_INTERFERENCE.md](docs/WIRING_AND_INTERFERENCE.md) |
@@ -75,7 +77,7 @@ Times and masses come from PrusaSlicer with a profile that imitates the P2S.
 
 ![Print plates](renders/plate_layout.png)
 
-The foam deck and saddle are cut from XPS foam and the four clamp pads from 1 mm silicone sheet.
+The foam deck, saddle and keel block are cut from XPS foam and the four clamp pads from 1 mm silicone sheet.
 
 ## Coordinates
 
@@ -86,6 +88,7 @@ X forward, Y port, Z up, origin on the tube axis at mid length, millimetres.
 ```bash
 bash cad/build_all.sh          # parts, harness, assembly, buoyancy, interference
 python cad/make_plates.py      # print plates
+python analysis/engineering_analysis.py   # depth, stability, power, heat, plots
 python analysis/make_bom.py    # BOM.md and bom.csv
 python docs/build_docs.py      # this README and the docs
 python docs/build_guide.py     # assembly guide
@@ -116,7 +119,7 @@ The sub floats up in every case. That is on purpose: if the battery, the compute
 
 Water can fill the infill of the outside prints ({f(H['void_cm3'])} cm³). In fresh water that leaves only {C[1]['net_g']:.0f} g of lift, so check buoyancy again after the first long dive. If it gets too low, add foam under the casing.
 
-- **Trim.** Both foam blocks stop 48.5 mm ahead of mid length. That lines the lift up with the weight, and the result is {trim}.
+- **Trim.** Both top foam blocks stop 62 mm ahead of mid length. That lines the lift up with the weight, and the result is {trim}.
 - **Fine trim.** The ballast bolts slide in the keel slots. Moving one weight 10 mm changes the angle by about 3°.
 - **Do not add weight on a dry float test.** With the prints full of water only {C[1]['net_g']:.0f} g is left in fresh water, and that is within the error of these estimates. Soak the sub for 30 minutes first, weigh the lift, and keep at least 50 g. Add foam if it is lower.
 
@@ -129,7 +132,7 @@ Water can fill the infill of the outside prints ({f(H['void_cm3'])} cm³). In fr
 | 3 in aluminum end cap (BR-100949-007) | 1000 m |
 | M10 vent and plug (BR-100783) | 1000 m |
 
-The tube sets the limit from supplier data: **150 m**. It is not a tested depth for this build. The printed parts carry no water pressure.
+These are supplier figures for the hull. **This build is limited to 4 m**, because the 15 psi XPS foam that keeps it afloat can crush at about 10.6 m. See the [engineering analysis](ENGINEERING_ANALYSIS.md). The printed parts carry no water pressure.
 
 ## Printed part checks (Mechvane 0.2.0)
 
@@ -159,7 +162,7 @@ The harness is a native CableCauldron design in [cad/harness.sc](../cad/harness.
 - F1 feeds the positive lever bus and the four ESCs.
 - F2 goes through Schottky diode D1 to buck A, which powers only the Pi. F3 goes through D2 to buck B, which powers only the ESP32.
 - C1 and C2, 1000 µF each, sit at the two buck inputs behind the diodes.
-- Four thrusters at full power can draw more than 15 A, so the firmware must limit total throttle.
+- Four thrusters at full power can draw more than 15 A, so the firmware must limit total throttle. [firmware/sub_limits.h](../firmware/sub_limits.h) does this with an estimate, not a current sensor.
 - The battery protection board and the charge lead are not in the CAD. There is about 5 mm at the front end of the pack for the board; check it before welding.
 
 ## Pin map for the firmware
@@ -258,7 +261,7 @@ The tether carries data only. The sub runs from its own battery.
 '''.replace('depth of battery','battery voltage'))
 open('docs/FAILURE_MODES_AND_REDUNDANCY.md','w').write(f'''# Top 5 failure points
 
-These are the five things most likely to lose or flood this sub, and what was changed so that one fault does not end the dive. The changes are in the CAD, the wiring and the BOM. **Items marked firmware still have to be written, and nothing has been tested in water.**
+These are the five things most likely to lose or flood this sub, and what was changed so that one fault does not end the dive. The changes are in the CAD, the wiring and the BOM. **Items marked firmware are in [firmware/sub_limits.h](../firmware/sub_limits.h) as tested functions, but the control program that calls them still has to be written. Nothing has been tested in water.**
 
 | # | Failure | Before | Now | What is left |
 |---|---|---|---|---|
@@ -337,7 +340,7 @@ These are the five things most likely to lose or flood this sub, and what was ch
 
 **Changed**
 - Each 200 g weight is bolted through the keel floor with a stainless M4x20 and a nylon lock nut. The bolts slide in slots for trim and then lock.
-- Foam ends 48.5 mm ahead of mid length, so the lift lines up with the weight. Calculated trim is {trim}.
+- Top foam ends 62 mm ahead of mid length, and a foam block fills the empty rear of the keel tray, so the lift lines up with the weight. Calculated trim is {trim}.
 - Ethernet bridge: plate 3 mm, legs 3.7 mm (were 2.4), with 45° webs. ESP32 posts 5.4 mm and Pi posts 6.0 mm.
 - Two bulkhead screws hit the Pi and ESP32 posts. They were moved and given head clearance.
 - Clearance holes are 3.4 mm for M3 and 4.5 mm for M4. The fit coupon on plate 3 checks insert, screw and tether fits first.
@@ -356,4 +359,139 @@ These are the five things most likely to lose or flood this sub, and what was ch
 | One thruster dead | - | come up, use the others |
 | Battery dead | floats up | pull in by the tether |
 ''')
+# ---------------------------------------------------------------- docs/ENGINEERING_ANALYSIS.md
+A=json.load(open('analysis/engineering_analysis.json')); D=A['depth']; ST=A['stability']; PR=A['propulsion']; EL=A['electrical']; TH=A['thermal']; SP=A['side_plate']; s4,s5=SP['4'],SP['5']; EP=EL['profiles']; TE=EL['tether']; op=D['at_op']
+heat='\n'.join('| %s | %.1f | %.0f | %.0f | %.0f | %s |'%(k,v['heat_W'],v['end_min'],v['air_end'],v['cell_end'],'%.0f min'%v['minutes_to_50'] if v['minutes_to_50'] else 'no') for k,v in TH['cases'].items())
+prof='\n'.join('| %s | %.1f | %.0f | %.2f |'%(k,v['amps'],v['minutes'],v['sag_V']) for k,v in EP.items())
+open('docs/ENGINEERING_ANALYSIS.md','w').write(f'''# Engineering analysis
+
+Calculated from the CAD, supplier figures and stated assumptions. **Nothing here has been measured on a built sub.** Script: [analysis/engineering_analysis.py](../analysis/engineering_analysis.py). Results: [analysis/engineering_analysis.json](../analysis/engineering_analysis.json).
+
+| Question | Result | Verdict |
+|---|---|---|
+| How deep? | **{D['operating_m']:.0f} m**, set by the foam (safety factor {op['foam_sf']:.1f}) | mark the tether at 4 m |
+| Does it float if everything fails? | {C[0]['net_g']:.0f} g of lift dry, {C[1]['net_g']:.0f} g with the prints full of water (fresh water) | yes, was 14 g |
+| Does it stay upright? | GM {ST['GM_submerged_mm']:.1f} mm under water, {ST['surface']['GM_T']:.1f} mm in roll at the surface | yes, but weakly |
+| Full vertical thrust | {PR['heave_moment_full_Nmm']:.0f} N·mm against {ST['righting_max_Nmm']:.0f} N·mm of righting moment | **can tip it: must be limited** |
+| Heat under water | {TH['cases']['water 25 °C, 12 A limit']['air_end']:.0f} °C average inside after {TH['cases']['water 25 °C, 12 A limit']['end_min']:.0f} min at the 12 A limit, 25 °C water | ok |
+| Heat on the bench in the sun | 50 °C after {TH['cases']['bench 30 °C, idle, in the sun']['minutes_to_50']:.0f} min, with the thrusters off | **do not** |
+| Four thrusters at full power | {EL['four_full_nominal_A']:.0f} to {EL['four_full_charged_A']:.0f} A through a 15 A fuse | **must be limited** |
+| Side plate stress | {s5['full_thrust']['vm']:.1f} MPa peak, safety factor {s5['full_thrust']['sf']:.1f} | ok |
+
+## What was changed
+
+- **Foam keel.** A 66 x 52 x 14 mm XPS block fills the empty rear of the keel tray, held by two zip ties. The two top foam blocks are 13.5 mm longer at the front. Lift with waterlogged prints went from 14 g to {C[1]['net_g']:.0f} g. Trim is {trim}. The cost is 0.4 mm of stability (11.9 to {ST['GM_submerged_mm']:.1f} mm).
+- **Safety limits for the ESP32.** [firmware/sub_limits.h](../firmware/sub_limits.h) limits current, vertical thrust, pitch, temperature and voltage, and stops the thrusters when both links are lost. It is tested on a PC, not on the sub.
+- **Heat alarm at no cost.** The MPU-6050 already on the sled has a temperature sensor. The limits use it: warning at 45 °C, stop at 50 °C.
+- **Guide, BOM and README.** 4 m limit, 10 minute bench rule, and the foam keel step.
+
+## 1. Depth
+
+![Depth](analysis_depth.png)
+
+| Check | Result |
+|---|---|
+| Tube | 88.9 mm outside, 76.2 mm inside, cast acrylic, 240 mm |
+| Thinnest wall allowed by the supplier tolerance | {D['worst_wall']['t']:.1f} mm (nominal {D['nominal']['t']:.2f} mm) |
+| Buckling, nominal wall, short dive | {D['nominal']['buckle_m']:.0f} m |
+| Buckling, thinnest wall, short dive | {D['worst_wall']['buckle_m']:.0f} m |
+| Buckling, thinnest wall, long load (half stiffness) | {D['worst_wall_creep']['buckle_m']:.0f} m |
+| **Hull limit with a safety factor of 3 on the row above** | **{D['hull_sf3_m']:.0f} m** |
+| XPS foam, 15 psi (104 kPa) minimum | crushes at {D['foam_crush_m']:.1f} m |
+| **Limit for this build, factor {D['foam_sf']} on the foam** | **{D['operating_m']:.0f} m** |
+
+- At 4 m the pressure is {op['p_kPa']:.0f} kPa. Tube hoop stress is {op['hoop_MPa']:.2f} MPa, end cap stress about {op['cap_MPa']:.0f} MPa, and the push on each end {op['end_load_N']:.0f} N. All are tiny for the hull. Buckling factor: {op['hull_buckling_sf']:.0f}.
+- The hull limit is a hand estimate and lower than the supplier's 150 m, on purpose: it uses the thinnest wall, soft acrylic, and a 0.8 factor for a tube that is not quite round.
+- **Losing {D['foam_loss_to_sink_pct']:.0f} % of the foam volume uses up all the lift** when the prints are full of water. So crushed foam means a sub that does not come back.
+- The vacuum test (10 inHg) loads the seals like {D['vacuum_test_equiv_m']:.1f} m of water, close to the 4 m limit. O-ring squeeze and groove sizes were not checked: they are machined by the supplier, and no drawing with those sizes was used here.
+- The ratings of the dome, penetrators and vent are the supplier's.
+- To go deeper, change the foam first. F-400 grade XPS (40 psi) would allow about 11 m with the same factor. Check the lift again after any change.
+
+## 2. Buoyancy and stability
+
+![Stability](analysis_stability.png)
+
+| | Value |
+|---|---|
+| Mass | {H['mass_g']:.0f} g |
+| Lift, fresh, prints dry / full of water | {C[0]['net_g']:.0f} g / {C[1]['net_g']:.0f} g |
+| Lift, salt, prints dry / full of water | {C[2]['net_g']:.0f} g / {C[3]['net_g']:.0f} g |
+| Centre of gravity | ({H['cg'][0]:.1f}, {H['cg'][1]:.1f}, {H['cg'][2]:.1f}) mm |
+| Centre of buoyancy | ({H['cb'][0]:.1f}, {H['cb'][1]:.1f}, {H['cb'][2]:.1f}) mm |
+| GM under water (same as CB above CG) | {ST['GM_submerged_mm']:.1f} mm |
+| GM at the surface, roll / pitch | {ST['surface']['GM_T']:.1f} / {ST['surface']['GM_L']:.1f} mm |
+| Righting moment | {ST['righting_per_deg_Nmm']:.1f} N·mm per degree, {ST['righting_max_Nmm']:.0f} N·mm at most |
+| Trim at rest | {trim} |
+
+**The weak point is pitch.**
+
+- The vertical thrusters sit {PR['heave_arm_mm']:.0f} mm in front of the centre of gravity. Diving at full thrust makes {PR['heave_moment_full_Nmm']:.0f} N·mm, more than the sub can resist. Above about {PR['vertical_cap_N']:.1f} N for the pair it leans more than 15° nose down.
+- Just holding depth takes {C[0]['net_g']/1000*9.81:.1f} N when the prints are dry, and leans it {PR['hover_pitch_dry_deg']:.0f}°. With {C[1]['net_g']:.0f} g of lift that is {PR['hover_pitch_wet_deg']:.0f}°. After the 30 minute soak, small stainless washers can bring the lift down, but never below 50 g.
+- The tether pulls at the saddle, 86 mm above the thrust line. **A steady {PR['tether_pull_15deg_N']:.0f} N pull (about 100 g) leans the sub 15°, and {PR['tether_pull_tip_N']:.0f} N can tip it.** Keep the tether slack.
+- The limits file holds vertical thrust to half speed, fades thrust from 15° and stops it at 30°.
+
+**Best next hardware change:** move all four thrusters about 25 mm aft, so the vertical pair sits over the centre of gravity, then trim again. That needs new side plates, guards, cable routes and an interference check, so it was not done here.
+
+## 3. Heat in the sealed hull
+
+![Heat](analysis_thermal.png)
+
+| Case | Heat (W) | Time (min) | Air inside (°C) | Cells (°C) | Reaches 50 °C |
+|---|---|---|---|---|---|
+{heat}
+
+- Heat path: {TH['UA_W_per_K']['water']:.2f} W per °C in water and {TH['UA_W_per_K']['air']:.2f} W per °C in air. The air inside is the bottleneck, not the water. The foam saddle covers part of the tube, and that is included.
+- These are averages. The Pi, the ESP32 and the two supplies run hotter than the air next to them.
+- **Bench rule:** closed hull in air for 10 minutes at most, thrusters off, in the shade. For longer tests, leave the hull open. Never run the thrusters dry.
+
+## 4. Power and tether
+
+![Power](analysis_power.png)
+
+| Use | Pack current (A) | Run time (min) | Voltage drop (V) |
+|---|---|---|---|
+{prof}
+
+- Pack: 3S2P Samsung 30Q, {EL['pack_Wh_usable']:.0f} Wh usable (80 %). Computers and camera take about {EL['hotel_W']:.1f} W.
+- One thruster at full power on 11.1 V: about {EL['one_full_A']:.1f} A. The seller now lists 12 A and 192 W at 16 V; it used to say 130 W.
+- All four at full power: {EL['four_full_nominal_A']:.0f} A at 11.1 V, {EL['four_full_charged_A']:.0f} A on a full pack. That is over F1 (15 A) and over the 20 A protection board. **If the board trips first, the computers go dark too.**
+- The limits file keeps the estimate at 12 A or less: about {100*EL['cap4_nominal']:.0f} % speed on all four, {100*EL['cap4_charged']:.0f} % on a full pack.
+- A jammed motor could draw {EL['stall_est_A'][0]:.0f} to {EL['stall_est_A'][1]:.0f} A. This is a rough guess, because the winding resistance is not published. The Basic ESC reports no current and there is no current sensor, so **a jam is caught only by F1 or by the pilot.**
+- **Tether, backup serial:** 10 m has {TE['loop_ohm']:.1f} Ω of loop resistance and {TE['cap_nF']:.2f} nF. The edge delay is {TE['tau_pct_of_bit']:.1f} % of a bit at 57600 baud, so there is plenty of room.
+- **Tether, Ethernet:** about {TE['eth_dB_10m']:.1f} dB of loss in 10 m, against a limit of {TE['eth_budget_dB']:.0f} dB. No power goes through the tether, so its voltage drop does not matter.
+
+## 5. Thrust, drag and strength
+
+| | Value |
+|---|---|
+| Thrust, one thruster, 11.1 V, with guards (15 % loss assumed) | {PR['thrust_each_full_N']:.1f} N |
+| Speed at the 15° pitch limit, tether trailing slack | about {PR['speed_cap_no_cable']:.1f} m/s |
+| Same, 5 m of tether across the flow | about {PR['speed_cap_cable']:.1f} m/s |
+| Dive speed at the vertical limit | about {PR['descent_at_cap']:.1f} m/s |
+| Side plate, one thruster at 22 N on each mount | {s5['full_thrust']['vm']:.1f} MPa (5 mm mesh), {s4['full_thrust']['vm']:.1f} MPa (4 mm mesh) |
+| Movement at the vertical thruster | {s4['full_thrust']['tip_mm'][1]:.2f} mm |
+| Side plate, carried or jammed at 5 g | {s4['jammed_or_carried_5g']['vm']:.1f} MPa, factor {s4['jammed_or_carried_5g']['sf']:.0f} |
+| Motor shaft, if 4 mm (size not published) | {PR['shaft_tau_MPa_4mm']:.0f} MPa running, {PR['shaft_tau_30A_MPa_4mm']:.0f} MPa jammed at 30 A |
+| Lowest side plate modes, dry | {s4['f_dry'][0]:.0f}, {s4['f_dry'][1]:.0f}, {s4['f_dry'][2]:.0f} Hz |
+| Lowest side plate modes, in water | {s4['f_wet'][0]:.0f}, {s4['f_wet'][1]:.0f}, {s4['f_wet'][2]:.0f} Hz |
+
+- Side plate: linear finite elements with ten-node tetrahedra, {s5['nodes']:,} and {s4['nodes']:,} nodes, PLA at 2.6 GPa and 35 MPa. The peak sits in one corner at a clamp ring and changes 10 % between the meshes, so the table at the top uses the higher stress. Movement and frequencies change by less than 1 %. The clamp rings are treated as rigid.
+- **Vibration.** The shaft turns at about {PR['shaft_1x_Hz_full']:.0f} Hz at full power, so it passes the {s4['f_wet'][0]:.0f} Hz mode near {100*s4['f_wet'][0]/PR['shaft_1x_Hz_full']:.0f} % speed. If the picture shakes there, change speed instead of holding it, and check for a chipped prop.
+- Long loads matter more than these peaks for PLA. Check the clamp rings and the saddle before each dive.
+
+## Before the first real dive
+
+1. Soak for 30 minutes and weigh the lift: 50 g or more.
+2. In a pool, raise vertical thrust slowly and note the angle. Lower `VERT_MAX` if it leans more than 15°.
+3. Measure pack current with a clamp meter at full forward and full dive. Correct `I_FULL_A`.
+4. Log the MPU-6050 temperature for a whole pack.
+5. Put tape on the tether at 4 m.
+
+## Main assumptions
+
+Drag coefficient 1.0 for the body, 1.2 for the tether. Full motor speed is 80 % of the no-load speed. Cell resistance 26 mΩ. Inside heat transfer 9 W/m²K. Sun: half of 800 W/m² on the tube turns to heat inside. Motor current follows speed cubed, and thrust follows speed squared. Expect errors of 30 % or more in speed, heat and thrust.
+
+Sources: [tube](https://bluerobotics.com/store/watertight-enclosures/locking-series/wte-locking-tube-r1-vp/), [thruster](https://www.underwaterthruster.com/products/apisqueen-u2-mini-underwater-thruster-2-1kg-thrust-16v-130w), [foam](https://partnersupplyusa.com/products/owens-corning-9we-owens-corning-foamular-ngx-project-panel-xps-rigid-foam-board-insulation-1-in-x-2-ft-x-2-ft), read December 27, 2026.
+''')
+
 print('docs ok',pairs,bad,trim,hrs,round(g))

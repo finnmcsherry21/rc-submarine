@@ -7,6 +7,7 @@ $PY cad/route_vertical_cables.py save
 $PY cad/build_harness.py
 $PY cad/build_final.py
 $PY analysis/hydrostatics.py
+$PY analysis/engineering_analysis.py
 mkdir -p _work/rend
 $PY renders/scripts/export_meshes.py
 $PY analysis/mesh_interference.py

@@ -8,10 +8,10 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 |---|---|
 | Size | 321 x 292 x 187 mm, cables and tether tail not included |
 | Mass | 3.10 kg |
-| Buoyancy | floats up by 195 g in fresh water and 277 g in salt water; 14 g and 92 g if water fills the prints |
-| Trim | 1.0° nose up, centre of buoyancy 11.9 mm above the centre of gravity |
+| Buoyancy | floats up by 278 g in fresh water and 362 g in salt water; 97 g and 177 g if water fills the prints |
+| Trim | 0.8° nose up, centre of buoyancy 11.5 mm above the centre of gravity |
 | Hull | Blue Robotics 3 in cast acrylic tube, 240 mm, with dome and 7-hole aluminum end cap |
-| Depth | 150 m tube rating from the supplier. The finished sub is untested; start in a pool |
+| Depth | **4 m limit**, set by the foam. The hull itself is far stronger (tube rated 150 m by the supplier). Untested; start in a pool |
 | Propulsion | 4 x APISQUEEN U2 mini, 2 horizontal and 2 vertical, one Basic ESC and two prop guards each |
 | Power | 6 x 18650 in 3S2P; three fused feeds; a separate LM2596 supply for each computer |
 | Computers | Raspberry Pi Zero 2 W with Camera Module 3 Wide and W5500 Ethernet; ESP32 DevKit V1 for thrusters, IMU and leak |
@@ -20,13 +20,14 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 | Wiring | 68 wires inside the hull, 4 cables outside |
 | Parts to buy | $1,306.84 before shipping and tax; 26 lines already owned |
 
-**Status:** designed and checked in software. It has not been printed, sealed or run. There is no firmware in this repository; the pin map and the failsafes it must have are in the docs.
+**Status:** designed and checked in software. It has not been printed, sealed or run. The only firmware here is [firmware/sub_limits.h](firmware/sub_limits.h), the safety limits, tested on a PC and not on the sub. The control program still has to be written; its pin map is in the docs.
 
 ## Start here
 
 1. [Assembly guide (PDF)](docs/ASSEMBLY_GUIDE.pdf): printing, inserts, wiring, sealing, vacuum test and trim, in pictures
 2. [Bill of materials](BOM.md), also as [bom.csv](bom.csv)
 3. [Top 5 failure points and what was changed](docs/FAILURE_MODES_AND_REDUNDANCY.md)
+4. [Engineering analysis](docs/ENGINEERING_ANALYSIS.md): depth, stability, heat, power, thrust and strength
 
 ## Files
 
@@ -36,6 +37,7 @@ A small tethered RC submarine with a 3 in acrylic pressure hull, four guarded th
 | STEP assembly (zipped, 175 MB unpacked) | [cad/rc_submarine_assembly.step.zip](cad/rc_submarine_assembly.step.zip) |
 | Printed parts | [cad/parts](cad/parts), STL in [print/stl](print/stl) |
 | Print plates (3MF) | [print](print) |
+| Safety limits for the ESP32 | [firmware/sub_limits.h](firmware/sub_limits.h), test in [firmware/test_limits.cpp](firmware/test_limits.cpp) |
 | Communications | [docs/COMMS_TRADE_STUDY.md](docs/COMMS_TRADE_STUDY.md) |
 | Buoyancy, trim and print checks | [docs/HYDROSTATICS_AND_STRUCTURES.md](docs/HYDROSTATICS_AND_STRUCTURES.md) |
 | Wiring and interference | [docs/WIRING_AND_INTERFERENCE.md](docs/WIRING_AND_INTERFERENCE.md) |
@@ -68,7 +70,7 @@ Times and masses come from PrusaSlicer with a profile that imitates the P2S.
 
 ![Print plates](renders/plate_layout.png)
 
-The foam deck and saddle are cut from XPS foam and the four clamp pads from 1 mm silicone sheet.
+The foam deck, saddle and keel block are cut from XPS foam and the four clamp pads from 1 mm silicone sheet.
 
 ## Coordinates
 
@@ -79,6 +81,7 @@ X forward, Y port, Z up, origin on the tube axis at mid length, millimetres.
 ```bash
 bash cad/build_all.sh          # parts, harness, assembly, buoyancy, interference
 python cad/make_plates.py      # print plates
+python analysis/engineering_analysis.py   # depth, stability, power, heat, plots
 python analysis/make_bom.py    # BOM.md and bom.csv
 python docs/build_docs.py      # this README and the docs
 python docs/build_guide.py     # assembly guide

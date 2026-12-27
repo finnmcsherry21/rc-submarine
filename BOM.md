@@ -99,7 +99,7 @@ Prices are US dollars, read on December 27, 2026, before shipping and tax. Order
 | Item | Part number | Need | Order | Unit | Subtotal | Use |
 |---|---|---|---|---|---|---|
 | [Stainless ballast weight, 200 g](https://bluerobotics.com/store/watertight-enclosures/ballast/ballast-200g-r2-rp/) | BALLAST-200G-R2 | 2 | 2 | $14.00 | $28.00 | Keel |
-| [XPS foam panel, 1 in x 2 ft x 2 ft](https://partnersupplyusa.com/products/owens-corning-9we-owens-corning-foamular-ngx-project-panel-xps-rigid-foam-board-insulation-1-in-x-2-ft-x-2-ft) | Foamular NGX 9WE | 1 | 1 | $12.12 | $12.12 | Foam deck and saddle; the saddle is two glued layers |
+| [XPS foam panel, 1 in x 2 ft x 2 ft](https://partnersupplyusa.com/products/owens-corning-9we-owens-corning-foamular-ngx-project-panel-xps-rigid-foam-board-insulation-1-in-x-2-ft-x-2-ft) | Foamular NGX 9WE | 1 | 1 | $12.12 | $12.12 | Foam deck, saddle and keel block; the saddle is two glued layers. 15 psi foam: 4 m depth limit |
 | [Silicone sheet, 1 mm, adhesive back, 3 pack](https://www.amazon.com/dp/B0FR8RZ64B) | generic | 1 | 1 | $16.49 | $16.49 | Clamp ring pads |
 
 ### Wire and consumables
@@ -113,7 +113,7 @@ Prices are US dollars, read on December 27, 2026, before shipping and tax. Order
 | [Adhesive lined heat shrink kit](https://www.walmart.com/ip/18599268774) | generic | 1 | 1 | $12.74 | $12.74 | All joints, tether splice |
 | [Molykote 111 silicone grease, 6 g](https://clivecoffee.com/products/dow-111-food-safe-lubricant) | Molykote 111 | 1 | 1 | $3.00 | $3.00 | O-rings |
 | [Silica gel packs](https://www.amazon.com/dp/B00DNRI6HQ) | generic | 1 | 1 | $7.79 | $7.79 | Stops dome fog |
-| [Zip ties](https://www.amazon.com/dp/B07P6JDW9L) | generic | 1 | 1 | $4.99 | $4.99 | Prop guards, cables, tether saddle |
+| [Zip ties](https://www.amazon.com/dp/B07P6JDW9L) | generic | 1 | 1 | $4.99 | $4.99 | Prop guards, cables, tether saddle, foam keel |
 
 ### Assembly and test tools
 

@@ -33,7 +33,7 @@ ITEMS=[ # name, file, matrix
 ('Thruster stbd horizontal',C('apisqueen_u2_mini_thruster'),M(((0,-1,0),(0,0,-1),(1,0,0)),(-51.3,-Y,13.4))),
 ('Thruster stbd vertical',C('apisqueen_u2_mini_thruster'),M(((-1,0,0),(0,0,-1),(0,-1,0)),(1.6,-Y,20.7))),
 ('Side plate port',P('side_plate'),M(I,(0,0,0))),('Side plate stbd',P('side_plate'),M(RXPI,(0,0,0))),
-('Deck casing',P('deck_casing'),M(I,(0,0,0))),('Foam deck',P('foam_deck'),M(I,(0,0,0))),('Foam saddle',P('foam_saddle'),M(I,(0,0,0))),('Sail',P('sail'),M(I,(0,0,0))),
+('Deck casing',P('deck_casing'),M(I,(0,0,0))),('Foam deck',P('foam_deck'),M(I,(0,0,0))),('Foam saddle',P('foam_saddle'),M(I,(0,0,0))),('Foam keel',P('foam_keel'),M(I,(0,0,0))),('Sail',P('sail'),M(I,(0,0,0))),
 ('Tether clamp base',P('tether_clamp_base'),M(I,(0,0,0))),('Tether clamp cap',P('tether_clamp_cap'),M(I,(0,0,0))),('Keel tray',P('keel_tray'),M(I,(0,0,0))),
 ('Sled deck',P('sled_deck'),M(I,(0,0,0))),('Sled bulkhead',P('sled_bulkhead'),M(I,(0,0,0))),
 ('Battery cradle',P('battery_cradle'),M(I,(0,0,0))),('Ethernet bridge',P('ethernet_bridge'),M(I,(0,0,0))),('W5500 shim',P('w5500_shim'),M(I,(0,0,0))),('Camera mast',P('camera_mast'),M(I,(0,0,0))),
