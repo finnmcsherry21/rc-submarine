@@ -1,0 +1,71 @@
+{
+  "diagram": "docs/wiring_to_mcu_V3.png",
+  "wire_schedule_source": "scripts/routes_V3.py + scripts/wiring_2d_V3.py; lengths from cad/harness_paths.json and docs/WIRING_AND_INTERFERENCE.md",
+  "parts": {
+    "BAT": {
+      "file": "pack_3s.jpg",
+      "kind": "real product photo"
+    },
+    "F1/F2/F3": {
+      "file": "fuse_keystone.png",
+      "kind": "real product photo",
+      "source": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/368/3568.JPG"
+    },
+    "levers": {
+      "file": "lever2-5.png",
+      "kind": "real product photo",
+      "source": "WAGO 221 series"
+    },
+    "BA/BB": {
+      "file": "lm2596.png",
+      "kind": "real product photo"
+    },
+    "C1/C2": {
+      "file": "cap.png",
+      "kind": "real product photo"
+    },
+    "PI": {
+      "file": "pi_zero2w.jpg",
+      "kind": "real product photo"
+    },
+    "ESP": {
+      "file": "esp32.png",
+      "kind": "real product photo"
+    },
+    "IMU": {
+      "file": "mpu6050_board.png",
+      "kind": "real product photo"
+    },
+    "W5": {
+      "file": "w5500_top.png",
+      "kind": "real product photo"
+    },
+    "SOS": {
+      "file": "sos_board.png",
+      "kind": "real product photo"
+    },
+    "ESC": {
+      "file": "esc.png",
+      "kind": "real product photo"
+    },
+    "penetrators": {
+      "file": "penetrator.png",
+      "kind": "real product photo (WLP-M10 penetrator)"
+    },
+    "thrusters": {
+      "file": "thruster_u2.png",
+      "kind": "real product photo"
+    },
+    "RJ": {
+      "file": "rj45_cut.png",
+      "kind": "photo cut-out"
+    },
+    "D1/D2, resistors, probes": {
+      "kind": "drawn, simple axial/probe shapes"
+    }
+  },
+  "notes": [
+    "Pin positions were checked against the photos with coordinate grids.",
+    "W5 mask cleaned of background speckle noise."
+  ]
+}

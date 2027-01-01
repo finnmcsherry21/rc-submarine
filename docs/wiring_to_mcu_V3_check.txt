@@ -1,0 +1,23 @@
+RC submarine - wiring_to_mcu_V3 (2D)
+wires drawn: 96
+overlaps: 0
+through_parts: 0
+t_junctions: 0
+empty_lever_ports: 0
+duplicate_wire_ids: 0
+wires_without_exactly_one_label: 0
+labels_without_wire: 0
+label_label_collisions: 0
+labels_covering_other_wires: 0
+table_vs_drawing_id_mismatch: 0
+
+--- Shared strict checker (/workspace/wiring-standard/check_wiring.py) ---
+wires through parts (strict): 0
+terminal approach crosses another pin: 0
+overlaps: 0
+parallel runs closer than 16 px: 0
+T-junctions: 0
+endpoint errors: 0
+point crossings (allowed): 790
+SHARED STRICT CHECKER RESULT: PASS
+RESULT: PASS

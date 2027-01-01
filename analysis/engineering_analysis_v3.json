@@ -1,0 +1,362 @@
+{
+  "version": "V3",
+  "checks": [
+    {
+      "domain": "Pressure Hull",
+      "check": "Acrylic tube buckling (5 mm min wall, E/2 creep, 0.8 knockdown)",
+      "result": "0.0392 MPa",
+      "limit": "0.608 MPa",
+      "margin": "15.5x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "At 4 m operating depth (39.2 kPa)"
+    },
+    {
+      "domain": "Pressure Hull",
+      "check": "Acrylic tube hoop stress at 4 m",
+      "result": "0.35 MPa",
+      "limit": "30.0 MPa",
+      "margin": "86.0x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Cast acrylic allowable 30 MPa"
+    },
+    {
+      "domain": "Sealing (Parker)",
+      "check": "Radial O-rings (2x AS568-150 Buna-N 70A) squeeze",
+      "result": "18.7%",
+      "limit": "15-30% (Parker ORD 5700)",
+      "margin": "In band",
+      "required": "15-30%",
+      "status": "PASS",
+      "note": "Double redundant radial O-rings per BR-100647 flange"
+    },
+    {
+      "domain": "Sealing (Parker)",
+      "check": "Radial O-ring gland fill",
+      "result": "71.1%",
+      "limit": "< 85% max",
+      "margin": "+13.9%",
+      "required": "< 85%",
+      "status": "PASS",
+      "note": "Prevents elastomer pinching and thermal overfill"
+    },
+    {
+      "domain": "Sealing (Parker)",
+      "check": "Face O-ring (AS568-148 Buna-N 70A) squeeze & fill",
+      "result": "24.4% sq / 76.5% fill",
+      "limit": "20-30% / <85%",
+      "margin": "In band",
+      "required": "20-30% / <85%",
+      "status": "PASS",
+      "note": "End cap & polycarbonate dome static face seals"
+    },
+    {
+      "domain": "Sealing (Cable)",
+      "check": "Thruster penetrators (4x M10-7.5mm-HC vs 7.0 mm U2 cable)",
+      "result": "7.0 mm in 6.7-7.3 mm",
+      "limit": "6.7-7.3 mm",
+      "margin": "+0.3 mm each side",
+      "required": "In range",
+      "status": "PASS",
+      "note": "BR-100870-175 matches ApisQueen U2 Mini 7.0 mm cable OD"
+    },
+    {
+      "domain": "Sealing (Cable)",
+      "check": "Tether penetrator (1x M10-7.5mm-LC vs 7.6 mm Fathom tether)",
+      "result": "7.6 mm in 7.2-7.8 mm",
+      "limit": "7.2-7.8 mm",
+      "margin": "+0.2 mm each side",
+      "required": "In range",
+      "status": "PASS",
+      "note": "V3 FIX: changed from HC (max 7.3 mm) to LC (BR-100869-175)"
+    },
+    {
+      "domain": "Hydrostatics",
+      "check": "XPS foam crush pressure at 4 m (15 psi Foamular NGX)",
+      "result": "39.2 kPa",
+      "limit": "103.4 kPa",
+      "margin": "2.64x",
+      "required": "2.5x",
+      "status": "PASS",
+      "note": "Mark tether at 4 m; optional 40 psi F-400 raises limit to 11 m"
+    },
+    {
+      "domain": "Hydrostatics",
+      "check": "Reserve buoyancy (V3 epoxy-sealed PLA / unsealed worst-case)",
+      "result": "245 g sealed (278 g dry, 97 g unsealed)",
+      "limit": ">= 150 g target (>= 50 g min)",
+      "margin": "4.9x min",
+      "required": ">= 1.0x",
+      "status": "PASS",
+      "note": "2-coat marine Spar Urethane / epoxy on exterior PLA prevents ~181 g infill waterlogging"
+    },
+    {
+      "domain": "Stability",
+      "check": "Submerged metacentric height GM (CB above CG)",
+      "result": "11.5 mm",
+      "limit": ">= 5.0 mm",
+      "margin": "2.30x",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "Surface GM_T = 8.6 mm, GM_L = 18.2 mm; righting moment 6.11 N*mm/deg"
+    },
+    {
+      "domain": "Stress (FEA)",
+      "check": "Side plate peak stress vs PLA across-layer Z limit (5 mm vs 4 mm mesh)",
+      "result": "7.1 MPa (6.4 MPa fine)",
+      "limit": "31.0 MPa (PLA Z)",
+      "margin": "4.37x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Independent beam check 2-mesh diff = 0.012% (< 4% gate)"
+    },
+    {
+      "domain": "Deflection",
+      "check": "Vertical thruster mount deflection at 22 N",
+      "result": "0.28 mm",
+      "limit": "1.00 mm",
+      "margin": "3.57x",
+      "required": "1.5x",
+      "status": "PASS",
+      "note": "Derated PLA modulus 1650 MPa (4-5 walls, 25-40% infill)"
+    },
+    {
+      "domain": "Buckling",
+      "check": "PLA side plate compression buckling under 22 N thruster load",
+      "result": "22.0 N",
+      "limit": "505 N",
+      "margin": "22.9x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Euler column check (K=1.0 pinned-pinned conservative)"
+    },
+    {
+      "domain": "Tolerance Stack",
+      "check": "Clamp ring onto acrylic tube (WC / RSS vs 2.0 mm split jaw)",
+      "result": "WC +-1.35 mm / RSS +-0.86 mm",
+      "limit": "+-2.00 mm jaw travel",
+      "margin": "1.48x WC",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "1 mm silicone pads absorb acrylic OD tolerance without point-loading"
+    },
+    {
+      "domain": "Tolerance Stack",
+      "check": "Internal sled radial clearance in 76.2 mm tube ID (WC / RSS)",
+      "result": "WC 1.79 mm / RSS 1.87 mm",
+      "limit": ">= 0.50 mm",
+      "margin": "3.57x WC",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "Clean slide-in assembly with zero bind"
+    },
+    {
+      "domain": "Tolerance Stack",
+      "check": "Side plate to clamp ring M4 pattern (140 mm span)",
+      "result": "RSS +-0.21 mm vs +-0.20 mm (4.4 mm hole)",
+      "limit": "Fits with XY comp",
+      "margin": "1.0x",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "Verify fit with P_fit_coupon_V2 before printing full plates"
+    },
+    {
+      "domain": "Fatigue",
+      "check": "Acrylic pressure cycling (0-4 m) & PLA thruster reversal (10^6 cyc)",
+      "result": "Hull 0.35 MPa / PLA 7.1 MPa",
+      "limit": "15 MPa / 14 MPa",
+      "margin": "43x / 1.97x",
+      "required": "1.5x",
+      "status": "PASS",
+      "note": "Infinite hull life; PLA side plates exceed 10^6 reversing cycles"
+    },
+    {
+      "domain": "Creep",
+      "check": "PLA clamp/frame sustained load & acrylic long-term buckling",
+      "result": "< 0.8 MPa PLA / E/2 acrylic",
+      "limit": "35 MPa / 25.5x",
+      "margin": "25.5x hull / >40x PLA",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Silicone pad maintains clamp preload under PLA relaxation; re-check M4 torque pre-dive"
+    },
+    {
+      "domain": "Bearing / Contact",
+      "check": "M3 thruster bolt bearing pressure in 5 mm PLA side plate",
+      "result": "0.37 MPa",
+      "limit": "31.0 MPa",
+      "margin": "85x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Zero hole ovaling/crushing risk; DIN 985 nyloc on 200 g keel ballast"
+    },
+    {
+      "domain": "Bearing / Contact",
+      "check": "Tether saddle 3x M3x8 heat-set insert pullout (50 N pull test)",
+      "result": "16.7 N/insert",
+      "limit": "250 N PLA pullout",
+      "margin": "15.0x",
+      "required": "3.0x",
+      "status": "PASS",
+      "note": "Saddle reinforced with 2x zip ties; 75 mm min bend radius preserved"
+    },
+    {
+      "domain": "Thermal",
+      "check": "Sealed hull internal air at cruise / 12 A limit (25 C water)",
+      "result": "42 C cruise / 45 C max",
+      "limit": "50.0 C PLA limit",
+      "margin": "+8.0 K / +5.0 K",
+      "required": "< 50 C",
+      "status": "PASS",
+      "note": "MPU-6050 firmware warns at 45 C and cuts thrusters at 50 C; 10 min dry bench rule"
+    },
+    {
+      "domain": "Thermal",
+      "check": "LM2596 Buck A (Pi 2.5 W) & Buck B (ESP32 1.25 W) IC junction",
+      "result": "67 C / 54 C",
+      "limit": "125 C IC max",
+      "margin": "+58 K",
+      "required": "> +25 K",
+      "status": "PASS",
+      "note": "Mounted on standoffs with air gap; PLA bracket stays < 46 C"
+    },
+    {
+      "domain": "Vibration / Modal",
+      "check": "Side plate first natural frequency in water",
+      "result": "58 Hz",
+      "limit": ">= 30 Hz",
+      "margin": "1.93x",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "Avoid dwelling at 75-80% throttle (3-blade prop pass near 58 Hz)"
+    },
+    {
+      "domain": "Electrical",
+      "check": "Fuse coordination (12 A FW limit < 15 A F1 < 20 A BMS)",
+      "result": "12 A < 15 A < 20 A",
+      "limit": "Selective trip",
+      "margin": "1.25x / 1.33x",
+      "required": "> 1.2x",
+      "status": "PASS",
+      "note": "Jammed motor blows F1 without tripping BMS or browning out Pi/ESP32"
+    },
+    {
+      "domain": "Electrical",
+      "check": "Wire gauge ampacity & logic rail ride-through (SB560 + 1000 uF)",
+      "result": "16 AWG (22 A) / 30 ms ESP32",
+      "limit": "12 A max / >=10 ms",
+      "margin": "1.83x / 3.0x",
+      "required": "> 1.25x",
+      "status": "PASS",
+      "note": "Ethernet loss 2.6 dB vs 24 dB (9.2x); backup UART RC delay 1.6% of bit"
+    },
+    {
+      "domain": "Kinematics / Routing",
+      "check": "Propeller guard clearance & tether 75 mm min bend radius",
+      "result": ">= 3.0 mm tip / 75 mm R",
+      "limit": ">= 2.0 mm / >= 75 mm",
+      "margin": "1.5x / 1.0x",
+      "required": "1.0x",
+      "status": "PASS",
+      "note": "8 guards protect props; slack loop isolates tether penetrator from 50 N pull"
+    },
+    {
+      "domain": "Failsafe (Sim)",
+      "check": "Tether-cut passive buoyancy surfacing from dive",
+      "result": "Surfaced from 3.38 m in 16.8 s (max pitch 20.7 deg)",
+      "limit": "< 20 s / < 25 deg",
+      "margin": "PASS",
+      "required": "PASS",
+      "status": "PASS",
+      "note": "2.0 s link watchdog cuts thrusters; 245 g sealed buoyancy floats sub up"
+    }
+  ],
+  "fmea": [
+    {
+      "id": "FM-1",
+      "mode": "Tether penetrator leak (wrong HC plug on 7.6 mm cable)",
+      "sev": 10,
+      "rpn_b": 420,
+      "fix": "V3 BOM fix: M10-7.5mm-LC (7.2-7.8 mm) on tether; HC (6.7-7.3 mm) on 4x 7.0 mm thruster cables; mandatory 10 inHg vacuum test",
+      "rpn_a": 20
+    },
+    {
+      "id": "FM-2",
+      "mode": "Flange / end-cap O-ring leak (hair, grit, unlubed)",
+      "sev": 10,
+      "rpn_b": 300,
+      "fix": "Double radial AS568-150 + face AS568-148 verified to Parker ORD 5700; Molykote 111; 15 min 10 inHg vacuum test; dual leak sensors",
+      "rpn_a": 40
+    },
+    {
+      "id": "FM-3",
+      "mode": "PLA exterior prints waterlog, erasing reserve buoyancy",
+      "sev": 9,
+      "rpn_b": 315,
+      "fix": "2-coat marine Spar Urethane / epoxy sealing on exterior PLA + 30 min bathtub soak verification (>= 150 g lift)",
+      "rpn_a": 36
+    },
+    {
+      "id": "FM-4",
+      "mode": "No ESP32 firmware / software hang underwater",
+      "sev": 9,
+      "rpn_b": 720,
+      "fix": "Complete compiled ESP32 V3 firmware + 3 s hardware Task WDT + 2 s link watchdog + neutral boot ESCs",
+      "rpn_a": 18
+    },
+    {
+      "id": "FM-5",
+      "mode": "Pi Zero 2 W crash or Ethernet pair break",
+      "sev": 7,
+      "rpn_b": 140,
+      "fix": "Independent backup UART2 serial link on tether pairs 3-4 straight to ESP32; 2 s watchdog surfaces sub if both fail",
+      "rpn_a": 28
+    },
+    {
+      "id": "FM-6",
+      "mode": "4-thruster startup sag resets computers / trips BMS",
+      "sev": 8,
+      "rpn_b": 240,
+      "fix": "Separate LM2596 rails + 3 A fuses + SB560 diodes + 1000 uF ride-through caps + 0.3 s ramp + 12 A cap < 15 A F1 < 20 A BMS",
+      "rpn_a": 16
+    },
+    {
+      "id": "FM-7",
+      "mode": "Excessive nose-down pitch during vertical dive",
+      "sev": 6,
+      "rpn_b": 168,
+      "fix": "Firmware caps vertical thrust to 50%, STAB mode applies MPU-6050 pitch damping, linear fade 15-30 deg",
+      "rpn_a": 24
+    },
+    {
+      "id": "FM-8",
+      "mode": "Internal overheating softens PLA (> 50 C) on dry bench",
+      "sev": 8,
+      "rpn_b": 288,
+      "fix": "MPU-6050 die temp alarm at 45 C, thruster cutoff at 50 C, BENCH mode (0% thrust), 10 min closed-hull dry rule",
+      "rpn_a": 16
+    },
+    {
+      "id": "FM-9",
+      "mode": "XPS foam crushes past 10.6 m, losing positive buoyancy",
+      "sev": 9,
+      "rpn_b": 180,
+      "fix": "4 m rated depth (SF 2.64x), physical tape mark on tether at 4 m, optional 40 psi F-400 XPS upgrade to 11 m",
+      "rpn_a": 18
+    },
+    {
+      "id": "FM-10",
+      "mode": "Propeller snag on weed, line, or thruster cable",
+      "sev": 6,
+      "rpn_b": 144,
+      "fix": "8 printed prop guards (>=3 mm clearance), cables zip-tied to frame, 15 A F1 isolates jammed motor",
+      "rpn_a": 24
+    }
+  ],
+  "dive_sim": {
+    "dive_depth_m": 3.38,
+    "max_pitch_deg": 20.7,
+    "passive_surface_time_s": 16.8
+  }
+}

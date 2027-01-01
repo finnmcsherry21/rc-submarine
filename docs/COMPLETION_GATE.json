@@ -1,0 +1,105 @@
+{
+  "project": "rc-submarine",
+  "version": 3,
+  "generated": "2027-01-01T20:30:00+13:00",
+  "gate_status": "ready_for_signoff",
+  "checks": {
+    "cad_analysis": {
+      "ok": true,
+      "analysis": "docs/ANALYSIS_V3.md",
+      "checks": 27,
+      "failed": [],
+      "non_watertight": [],
+      "step": "CAD/RC_Submarine_Assembly_V2.step",
+      "plates": [
+        "CAD/RC_Submarine_Plate01_P2S_PLA_0.4_V2.3mf",
+        "CAD/RC_Submarine_Plate02_P2S_PLA_0.4_V2.3mf",
+        "CAD/RC_Submarine_Plate03_P2S_PLA_0.4_V2.3mf",
+        "CAD/RC_Submarine_Plate04_P2S_PLA_0.4_V2.3mf",
+        "CAD/RC_Submarine_Plate05_P2S_PLA_0.4_V2.3mf"
+      ]
+    },
+    "electronics": {
+      "ok": true,
+      "wiring": "docs/wiring_to_mcu_V3.png",
+      "evaluation": "docs/ELECTRONICS_V2.md",
+      "recommendation": "off-the-shelf modules now, custom carrier later",
+      "test_points": 7,
+      "pcb": "not applicable"
+    },
+    "documentation": {
+      "ok": true,
+      "required": [
+        "docs/rc-submarine_one_page_spec.pdf",
+        "CAD/BOM_V2.csv",
+        "docs/wire_lengths_V2.json",
+        "docs/wire_list_V2.csv",
+        "docs/PRINT_GUIDE_V2.md",
+        "README_V2.md"
+      ],
+      "missing": [],
+      "one_page_spec": {
+        "ok": true,
+        "pages": 1,
+        "missing_sections": [],
+        "images": 3,
+        "bytes": 780381
+      }
+    },
+    "code": {
+      "ok": true,
+      "entry_points": [
+        "firmware/rc_sub_v3/rc_sub_v3.ino",
+        "firmware/pi_bridge.py",
+        "firmware/topside_pilot.py",
+        "firmware/test_firmware_sim.cpp",
+        "firmware/test_limits.cpp"
+      ],
+      "readme": "firmware/README.md",
+      "compiled_target": "esp32:esp32:esp32 (357347 bytes flash / 27%, 25596 bytes RAM / 7%)",
+      "gap": null
+    }
+  },
+  "finn_signoff": {
+    "required": true,
+    "approved": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  "mini_factory": {
+    "auto_forward": false,
+    "blocked": true,
+    "reason": "Explicit sign-off from Finn is required before anything is forwarded to Mini Factory."
+  },
+  "spec_sha256": "f82e72b60cef5ae93bd852c0325f350a61187ba6b8c5d899e82eaec247e70646",
+  "electronics_framework": {
+    "real_photo_wiring": "docs/wiring_to_mcu_V2.png",
+    "photos": [
+      "cell18650",
+      "esc",
+      "esp32",
+      "fuse_keystone",
+      "lm2596",
+      "mpu6050",
+      "pizero",
+      "w5500",
+      "wago"
+    ],
+    "component_photos_dir": "docs/component_photos",
+    "test_points": [
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "TP5",
+      "TP6",
+      "TP7"
+    ],
+    "wire_list": "docs/wire_list.csv",
+    "wires": 21,
+    "overlapping_wires": 0,
+    "wire_colors": "red main power, black ground, blue secondary power, yellow/white/green signals",
+    "pcb_mounting_check": "No custom PCB (PCB/ folder is empty): off-the-shelf modules. Board mounting follows the bolt-into-plastic boss rule in the Board mounting section above.",
+    "previous_files": "docs/archive_blocks/"
+  }
+}
